@@ -1,183 +1,68 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Portfólio de Pedro Lucas. Projetos em Python e Luau para Discord e Roblox.">
-  <meta name="theme-color" content="#111419">
-  <title>Pedro Lucas | Portfólio</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --background: #111419;
-      --surface: #1a2027;
-      --line: #394550;
-      --text: #f3f6f3;
-      --muted: #b8c4c8;
-      --accent: #bdeea3;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font: 1rem/1.6 system-ui, sans-serif;
-    }
-    a { color: var(--accent); text-underline-offset: .22em; }
-    a:focus-visible, button:focus-visible, summary:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 5px;
-    }
-    .wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
-    header .wrap, footer .wrap {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: .75rem 1.5rem;
-      flex-wrap: wrap;
-      padding-block: 1.25rem;
-    }
-    header, footer { border-block-end: 1px solid var(--line); }
-    nav { display: flex; gap: .6rem 1rem; flex-wrap: wrap; }
-    nav a, .brand { color: var(--text); }
-    .brand { font-weight: 750; text-decoration: none; }
-    .hero {
-      padding-block: clamp(4rem, 12vw, 8rem);
-      border-block-end: 1px solid var(--line);
-      background: radial-gradient(ellipse at 100% 0%, #21392e 0%, transparent 60%);
-    }
-    h1, h2, h3, p { margin-block-start: 0; }
-    h1, h2 { line-height: 1.06; letter-spacing: -.045em; }
-    h1 { margin-block-end: 1.2rem; font-size: clamp(2.8rem, 8vw, 6.4rem); }
-    h2 { margin-block-end: 1.35rem; font-size: clamp(1.9rem, 4vw, 3rem); }
-    h3 { margin-block-end: .4rem; }
-    .stack { color: var(--accent); font-weight: 700; }
-    .intro { max-inline-size: 47ch; color: var(--muted); font-size: 1.16rem; }
-    .button {
-      display: inline-block;
-      padding: .6rem 1rem;
-      border: 1px solid var(--accent);
-      border-radius: .6rem;
-      background: var(--accent);
-      color: #102018;
-      font: inherit;
-      font-weight: 750;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .button[hidden] { display: none; }
-    .section { padding-block: clamp(2.7rem, 7vw, 4.5rem); }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-    .project {
-      padding: clamp(1rem, 3vw, 1.7rem);
-      border: 1px solid var(--line);
-      border-radius: 1rem;
-      background: var(--surface);
-    }
-    .project p, .services dd { color: var(--muted); }
-    .project .stack { color: var(--accent); margin-block-end: .5rem; }
-    details { border-block-start: 1px solid var(--line); padding-block-start: .65rem; }
-    summary { padding-block: .35rem; cursor: pointer; color: var(--accent); }
-    details p { margin: .65rem 0 0; }
-    .services { margin: 0; }
-    .services div {
-      padding: .8rem 0;
-      border-block-start: 1px solid var(--line);
-    }
-    dt { font-weight: 750; }
-    dd { margin: .15rem 0 0; }
-    .contact { border-block: 1px solid var(--line); background: var(--surface); }
-    .contact p { max-inline-size: 50ch; }
-    .contact code { color: var(--accent); font-size: 1em; }
-    #status { min-block-size: 1.6em; margin-block: .45rem 0; }
-    footer { border-block-end: 0; }
-    @media (max-width: 38rem) { .grid { grid-template-columns: 1fr; } }
-    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12121a">
+<meta name="description" content="Portfólio de Pedro Lucas: projetos em Python e Lua/Luau para Discord e Roblox, sites e modelagem 3D no Blender.">
+<title>Pedro Lucas | Projetos em Python e Luau</title>
+<style>
+:root{color-scheme:dark;--ink:#12121a;--panel:#1b1a25;--white:#f6f2ee;--muted:#c2bbcc;--line:#494052;--lime:#ddfd78;--lav:#bfb1fb;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--white);background:var(--ink);font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p,figure{margin:0}a{color:inherit}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}a,button,summary{-webkit-tap-highlight-color:transparent}button{font:inherit}[hidden]{display:none!important}.wrap{width:min(1152px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-6rem;left:1rem;z-index:4;background:var(--lime);color:var(--ink);padding:.5rem}.skip:focus{top:1rem}
+header{border-bottom:1px solid var(--line)}.nav{min-height:73px;display:flex;gap:12px 26px;align-items:center;justify-content:space-between}.wordmark{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none}.seal{display:grid;place-items:center;background:var(--lime);color:var(--ink);font:800 .82rem var(--mono);width:34px;height:34px;border-radius:2px}nav{display:flex;gap:clamp(12px,3vw,30px);flex-wrap:wrap}nav a,footer a{font-weight:650;text-decoration:none}nav a:hover,footer a:hover{color:var(--lime)}
+.hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center;padding-block:clamp(46px,7vw,94px)}.kicker,.label,.number,.caption,.tag{font:700 .75rem/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase}.kicker,.number{color:var(--lime)}h1,h2,h3{font-weight:900;line-height:.98;letter-spacing:-.056em}h1{font-size:clamp(3.4rem,8.2vw,7.1rem);margin-block:18px 23px;text-transform:uppercase}h1 span{display:block;color:var(--lime)}.lead{color:var(--muted);max-width:39ch;font-size:clamp(1rem,1.6vw,1.18rem)}.lead strong{color:var(--white)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}.button{min-height:46px;display:inline-flex;gap:14px;align-items:center;justify-content:center;padding:.63rem 1rem;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--white);font-weight:800;text-decoration:none;cursor:pointer}.primary{background:var(--lime);border-color:var(--lime);color:var(--ink)}.button:hover{border-color:var(--lime)}.primary:hover{background:#edffa8}.icon{font:800 .95rem var(--mono)}
+.cover{position:relative;border:1px solid #9b8ab5;padding:6px;background:#181521;box-shadow:8px 8px 0 #302541;transform:rotate(-1.2deg)}.cover svg,.art svg{display:block;width:100%;height:auto}.caption{display:flex;justify-content:space-between;gap:10px;padding:9px 6px 3px;color:var(--muted);font-size:.67rem}.chapter{border-top:1px solid var(--line);padding-block:clamp(40px,6vw,70px)}.chapter-head{display:flex;align-items:end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:24px}.chapter-head h2,.contact h2{font-size:clamp(2.45rem,5.3vw,4.7rem);margin-top:8px}.chapter-head p:last-child{color:var(--muted);max-width:33ch}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.card{background:var(--panel);border:1px solid var(--line);border-radius:5px;overflow:hidden}.art{position:relative}.art-label{position:absolute;left:12px;bottom:10px;background:#12121a;color:#f6f2ee;padding:3px 7px;font:700 .63rem/1.5 var(--mono);letter-spacing:.08em}.body{padding:clamp(19px,3.3vw,32px)}.card h3{font-size:clamp(1.75rem,3.4vw,2.65rem);margin:12px 0}.card p:not(.label),.card li{color:var(--muted)}.label{color:var(--lav)}.aurora .label{color:var(--lime)}.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:18px 0}.tags li{border:1px solid var(--line);padding:3px 7px}.card details{border-top:1px solid var(--line);padding-top:7px}.card summary{cursor:pointer;min-height:36px;padding-block:7px;color:var(--white);font-weight:780;list-style:none;display:flex;justify-content:space-between;gap:12px}.card summary::-webkit-details-marker{display:none}.card summary::after{content:'+';color:var(--lime);font:800 1.2rem var(--mono)}.card details[open] summary::after{content:'−'}.card details ul{padding-left:20px;margin:.6rem 0 0}.card details p{margin-top:.5rem}
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}.services div{border:1px solid var(--line);background:#191822;padding:17px}.services dt{font-weight:820;color:var(--white);margin-bottom:5px}.services dd{margin:0;color:var(--muted);font-size:.94rem}.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr);align-items:center;gap:24px;background:#242035;border:1px solid #75658f;padding:clamp(20px,5vw,55px);margin-bottom:55px;position:relative}.contact p:not(.number){color:var(--muted);margin-top:12px}.handle{border-left:2px solid var(--lime);padding-left:16px}.handle code{display:block;color:var(--lime);font-size:1.14rem;overflow-wrap:anywhere;margin:4px 0 12px}.handle #status{min-height:1.65em;font-size:.83rem;margin:5px 0 0}footer{border-top:1px solid var(--line)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-block:20px;color:var(--muted)}
+@media(max-width:790px){.hero{grid-template-columns:1fr}.cover{width:min(100%,540px);margin-inline:auto}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.wrap{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;gap:8px;padding-block:11px}.nav a{padding-block:4px}.hero{padding-top:36px}.cover{transform:none;box-shadow:4px 4px 0 #302541}.projects,.contact{grid-template-columns:1fr}.chapter-head{align-items:start}h1{font-size:clamp(3.05rem,13vw,4.3rem)}.services div{padding:12px}.contact{margin-bottom:35px}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.button{transition:background-color .18s,border-color .18s}}
+</style>
 </head>
-<body>
-  <header>
-    <div class="wrap">
-      <a class="brand" href="#inicio">Pedro Lucas</a>
-      <nav aria-label="Navegação principal">
-        <a href="#projetos">Projetos</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </div>
-  </header>
-  <main id="inicio">
-    <section class="hero" aria-labelledby="titulo">
-      <div class="wrap">
-        <p class="stack">Python · Lua / Luau</p>
-        <h1 id="titulo">Oi, sou Pedro Lucas</h1>
-        <p class="intro">Desenvolvo bots para Discord, sites sob medida e mecânicas para Roblox. Também faço modelos 3D no Blender.</p>
-        <a class="button" href="#projetos">Ver projetos</a>
-      </div>
-    </section>
-    <section class="wrap section" id="projetos" aria-labelledby="titulo-projetos">
-      <h2 id="titulo-projetos">Projetos pessoais</h2>
-      <div class="grid">
-        <article class="project">
-          <p class="stack">Python · Discord</p>
-          <h3>Bot de RPG para Discord</h3>
-          <p>Protótipo com comandos para jogadores e mecânicas de progressão.</p>
-          <details>
-            <summary>Ver detalhes do bot</summary>
-            <p>O projeto explora como treino e evolução podem funcionar por meio de comandos de barra no Discord.</p>
-          </details>
-        </article>
-        <article class="project">
-          <p class="stack">Luau · Roblox Studio</p>
-          <h3>Aurora Bots</h3>
-          <p>NPCs com comportamentos variados durante a partida.</p>
-          <details>
-            <summary>Ver detalhes dos NPCs</summary>
-            <p>O trabalho explora como combinar navegação pelo mapa e perfis de comportamento para reduzir movimentos repetitivos.</p>
-          </details>
-        </article>
-      </div>
-    </section>
-    <section class="wrap section" id="servicos" aria-labelledby="titulo-servicos">
-      <h2 id="titulo-servicos">Como posso ajudar</h2>
-      <dl class="grid services">
-        <div><dt>Web</dt><dd>Sites sob medida e novas funcionalidades.</dd></div>
-        <div><dt>Discord</dt><dd>Bots em Python com comandos, menus e automações.</dd></div>
-        <div><dt>Roblox</dt><dd>Mecânicas, NPCs e ajustes em scripts Luau.</dd></div>
-        <div><dt>Blender</dt><dd>Modelagem de objetos e outros recursos 3D para jogos.</dd></div>
-      </dl>
-    </section>
-    <section class="contact section" id="contato" aria-labelledby="titulo-contato">
-      <div class="wrap">
-        <h2 id="titulo-contato">Vamos conversar?</h2>
-        <p>Me chama no Discord e conta o que você quer criar ou melhorar e o prazo que tem em mente.</p>
-        <p>Discord <code id="discord">munipluca2</code></p>
-        <button class="button" id="copiar" type="button" hidden>Copiar usuário do Discord</button>
-        <p id="status" role="status"></p>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <span>Pedro Lucas</span>
-      <a href="https://github.com/pedrolucas4912">Perfil no GitHub</a>
-    </div>
-  </footer>
-  <script>
-    const copyButton = document.getElementById('copiar');
-    const statusMessage = document.getElementById('status');
-    if (navigator.clipboard?.writeText) {
-      copyButton.hidden = false;
-      copyButton.addEventListener('click', async () => {
-        const username = document.getElementById('discord').textContent.trim();
-        try {
-          await navigator.clipboard.writeText(username);
-          statusMessage.textContent = 'Usuário copiado.';
-        } catch {
-          statusMessage.textContent = 'Selecione e copie o usuário mostrado acima.';
-        }
-      });
-    }
-  </script>
+<body id="inicio">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap nav"><a class="wordmark" href="#inicio"><span class="seal" aria-hidden="true">PL</span>Pedro Lucas</a><nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav></div></header>
+<main id="conteudo">
+<section class="wrap hero" aria-labelledby="nome">
+<div><p class="kicker">Portfólio de desenvolvimento</p><h1 id="nome">Pedro <span>Lucas</span></h1><p class="lead">Crio bots para Discord, sites e mecânicas para Roblox. Trabalho principalmente com <strong>Python e Lua/Luau</strong> e também modelo em 3D no Blender.</p><div class="actions"><a class="button primary" href="#projetos">Explorar projetos <span class="icon" aria-hidden="true">↘</span></a><a class="button" href="#contato">Fale comigo</a></div></div>
+<figure class="cover" aria-hidden="true">
+<svg viewBox="0 0 560 414" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="sky" x2=".15" y2="1"><stop stop-color="#2a2141"/><stop offset="1" stop-color="#b379a9"/></linearGradient><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#251e34" opacity=".5"/></pattern><clipPath id="panel"><rect width="560" height="414"/></clipPath></defs>
+<g clip-path="url(#panel)"><path fill="url(#sky)" d="M0 0h560v414H0z"/><circle fill="#e5fc95" cx="387" cy="140" r="118"/><path fill="#b7d777" opacity=".8" d="M278 175h214l-3 7H281zm10 20h194l-5 6H293zm13 18h165l-6 6H308zm16 19h134l-10 6H327z"/><path fill="url(#dots)" d="M0 0h560v414H0z"/>
+<g fill="none" stroke="#f3cbe3" opacity=".6"><path d="M0 22l171 101M0 42l101 57M0 79l124 52M0 104l78 30M560 20l-143 72m143-41-112 53m112 6-55 25M14 222l110-42m400 5 36-8"/><path stroke-width="2" d="m67 83 18 8m-48 61 47-17m430-52 25-14"/></g>
+<path fill="#44334d" d="M0 315l42-10v-19h16v-28h24v41h27v-32h14v-43h6v43h26v21h18v-43h28v51h16v-17h23v33h45v-12h23v17h34v-28h30v-23h12v-16h4v16h11v22h29v-45h19v-45h5v45h20v28h16v-17h31v40h24v-22h28v-23h9v-31h10v31h10v147H0Z"/>
+<path fill="#251f35" d="M0 347h33v-33h32v35h25v-17h29v42h37v-23h31v-26h20v54h48v-21h72v-29h24v-19h13v61h43v-32h15v-27h21v42h19v-23h35v-41h19v-59h6v59h19v54h27v70H0z"/>
+<g fill="#cc9ac4" opacity=".8"><path d="M43 324h6v4h-6zm0 12h6v4h-6zm77 21h6v4h-6zm78-20h6v4h-6zm146-6h6v5h-6zm82-7h6v5h-6zm83-23h6v5h-6zm13 12h6v5h-6zm-13 12h6v5h-6z"/></g>
+<g stroke="#171424" stroke-width="5" stroke-linejoin="round">
+<path fill="#29253b" d="M113 423q8-62 60-95l61-29 70-5q41 16 64 55l27 74z"/>
+<path fill="#655879" d="M113 423q11-62 62-94l59-28 21 15-44 33-30 74zm186-119 33 9 43 60 16 50h-24l-38-74z"/>
+<path fill="#a57893" d="m226 275 8 49 31 32 39-42-16-53z"/>
+<path fill="#e7b8b3" d="M200 172q28-46 86-28 34 15 45 56l-4 39 11 25-16 7-12 26-23 17-23-6-31-27-21-27-22-44z"/>
+<path fill="#c18ba2" stroke="none" d="m192 193 31-21 48 16 18 39 36-17-18 44 12 13-12 28-20 15-20-6 15-21-15-31-19-21-9 41-20-35z"/>
+<path fill="#e5d9ed" d="m183 250-5-43-23 9 17-47-21-4 54-43-14-20 56 9 55-28-7 30 41 5-13 15 39 28-24 3 15 39-23-14-18 30-8-26-28 37 2-36-29 34-15-32-9 46-16-15-8 37z"/>
+<path fill="#9d8aaf" stroke="none" d="m181 209 31-53-12 49 34-43-8 43 36-34-15 51-13-26-9 46-16-15-7 20-16 1zm54-81 54-24-17 25 43-11-8 17 31 19-29-1 23 26-28-13-18 48-6-27 14-35-32 10 10-21-31 14z"/>
+<path fill="#ece5f4" stroke-width="3" d="m281 241 34-14-8 12-17 7z"/><path stroke="#526126" stroke-width="5" d="m300 235-1 6"/><path fill="none" stroke-width="3" d="m290 284 15-3m-83-34q-22-7-11 12l10 6"/>
+<path fill="#232033" d="m233 303 32 34 39-35 23 29-31 23-8 47-24 21-43-65-23-20z"/>
+</g><path fill="none" stroke="#ddfd78" stroke-width="3" d="m211 337 29 25 26 56m63-78-37 34-3 19"/><path fill="#ddfd78" d="m50 45 5 14 14 5-14 5-5 14-5-14-14-5 14-5zm456 186 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path fill="none" stroke="#f4e3ed" stroke-width="2" d="M17 57V17h40m486 40V17h-40M17 357v40h40m486-40v40h-40"/>
+</g></svg><figcaption class="caption"><span>Prólogo // Portfólio</span><span lang="ja">開幕</span></figcaption></figure>
+</section>
+<section class="wrap chapter" id="projetos" aria-labelledby="titulo-projetos">
+<div class="chapter-head"><div><p class="number">Capítulo 01</p><h2 id="titulo-projetos">Projetos em destaque</h2></div><p>Dois projetos pessoais: progressão de RPG no Discord e comportamento de NPCs no Roblox.</p></div>
+<div class="projects">
+<article class="card"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="pontos-rpg" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#443260"/></pattern></defs><path fill="#bca7ed" d="M0 0h510v215H0z"/><path fill="url(#pontos-rpg)" d="M0 0h510v215H0z"/><path fill="#e4d6ff" d="m90 215 300-215h73L167 215zm83 0L464 0h17L190 215z"/><g fill="none" stroke="#674ca2" stroke-width="2"><circle cx="251" cy="107" r="86"/><circle cx="251" cy="107" r="96" stroke-dasharray="5 6"/></g><g stroke="#211936" stroke-width="4" stroke-linejoin="round"><path fill="#66518e" d="m253 41 71 37 9 72-76 44-77-43 2-72z"/><path fill="#efe2ff" d="m249 28 71 37 9 72-76 44-77-43 2-72z"/><path fill="#c7aefa" d="m249 28-29 89 100-52-67 116-33-64-44 21 2-72z"/><path fill="none" d="m220 117 109 20m-109-20-42-51"/></g><path fill="#35264f" d="m110 37 4 11 11 4-11 4-4 11-4-11-11-4 11-4zm300 111 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></svg><span class="art-label">Arte conceitual · 01</span></div><div class="body"><p class="label">Python // Discord</p><h3>Bot de RPG</h3><p>Protótipo de RPG para Discord. Os jogadores interagem por comandos de barra, treinam e evoluem sem sair do servidor.</p><ul class="tags" aria-label="Recursos"><li class="tag">Comandos de barra</li><li class="tag">Progressão</li></ul><details><summary>Ver detalhes do bot</summary><p><strong>O que eu desenvolvi:</strong> comandos para jogadores e a lógica de treino e evolução. O protótipo explora como organizar a progressão em interações curtas, dentro do próprio Discord.</p></details></div></article>
+<article class="card aurora"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="grade-aurora" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="#6d874a" stroke-opacity=".56"/></pattern></defs><path fill="#c9e785" d="M0 0h510v215H0z"/><path fill="url(#grade-aurora)" d="M0 0h510v215H0z"/><path fill="#e3fbac" d="m0 157 409-157h45L0 176zm510 25-111 33h99l12-7z"/><path d="M47 159 144 106 217 154 316 99 401 125 464 68" fill="none" stroke="#31472b" stroke-width="3" stroke-dasharray="8 6"/><g fill="#eefbc3" stroke="#304124" stroke-width="3"><circle cx="47" cy="159" r="7"/><circle cx="144" cy="106" r="7"/><circle cx="401" cy="125" r="7"/><circle cx="464" cy="68" r="7"/></g><g stroke="#222d25" stroke-width="4" stroke-linejoin="round"><path fill="#6b8950" d="m202 142 49-23 57 24 1 29-55 28-53-24z"/><path fill="#344a35" d="m188 81 65-37 68 33-4 72-63 37-66-36z"/><path fill="#edf8c0" d="m188 81 65 31 68-35-68-33z"/><path fill="#91ac61" d="m188 81 65 31 1 74-66-36z"/><path fill="#dffe79" stroke="none" d="m201 110 15 8v13l-15-7zm26 12 16 8v14l-16-8z"/><path fill="none" stroke="#c1e785" stroke-width="2" d="m266 121 37-20m-37 29 37-20"/></g><path fill="none" stroke="#435d34" stroke-width="2" d="M20 55V20h35m435 35V20h-35"/></svg><span class="art-label">Arte conceitual · 02</span></div><div class="body"><p class="label">Lua/Luau // Roblox Studio</p><h3>Aurora Bots</h3><p>NPCs para Roblox com perfis de comportamento diferentes para evitar que todos se movam do mesmo jeito.</p><ul class="tags" aria-label="Recursos"><li class="tag">Navegação</li><li class="tag">Comportamento de NPCs</li></ul><details><summary>Ver detalhes dos NPCs</summary><p><strong>O que eu desenvolvi:</strong> lógica de navegação pelo mapa e perfis que variam o comportamento dos NPCs. O objetivo é reduzir padrões repetitivos durante a partida.</p></details></div></article>
+</div></section>
+<section class="wrap chapter" id="servicos" aria-labelledby="titulo-servicos"><div class="chapter-head"><div><p class="number">Capítulo 02</p><h2 id="titulo-servicos">Como posso ajudar</h2></div></div><dl class="services"><div><dt>Bots para Discord</dt><dd>Comandos, menus e automações em Python.</dd></div><div><dt>Roblox Studio</dt><dd>Mecânicas de jogo, NPCs e ajustes em scripts Luau.</dd></div><div><dt>Sites</dt><dd>Landing pages, portfólios e funcionalidades sob medida.</dd></div><div><dt>Blender</dt><dd>Modelagem de objetos e recursos 3D para jogos.</dd></div></dl></section>
+<section class="wrap contact" id="contato" aria-labelledby="titulo-contato"><div><p class="number">Capítulo 03</p><h2 id="titulo-contato">Vamos conversar?</h2><p>Me chama no Discord com a sua ideia, o que precisa ficar pronto e o prazo que você tem em mente.</p></div><div class="handle"><span class="label">Discord</span><code id="discord">munipluca2</code><button class="button primary" id="copiar" type="button" hidden>Copiar usuário do Discord</button><p id="status" role="status"></p></div></section>
+</main>
+<footer><div class="wrap"><span>Pedro Lucas · Portfólio</span><a href="https://github.com/pedrolucas4912">Perfil no GitHub <span aria-hidden="true">↗</span></a><a href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a></div></footer>
+<script>
+const button=document.querySelector('#copiar');
+const status=document.querySelector('#status');
+if(navigator.clipboard?.writeText){
+  button.hidden=false;
+  button.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(document.querySelector('#discord').textContent.trim());status.textContent='Usuário copiado.';}
+    catch{status.textContent='Selecione e copie o usuário acima.';}
+  });
+}
+</script>
 </body>
 </html>
