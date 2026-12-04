@@ -1,187 +1,108 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#12121a">
-<meta name="description" content="Portfólio de Pedro Lucas: projetos em Python e Lua/Luau para Discord e Roblox, sites e modelagem 3D no Blender.">
-<title>Pedro Lucas | Projetos em Python e Luau</title>
-<style>
-:root{color-scheme:dark;--ink:#12121a;--panel:#1b1a25;--white:#f6f2ee;--muted:#c2bbcc;--line:#494052;--lime:#ddfd78;--lav:#bfb1fb;--mono:ui-monospace,Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;color:var(--white);background:var(--ink);font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p,figure{margin:0}a{color:inherit}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}a,button,summary{-webkit-tap-highlight-color:transparent}button{font:inherit}[hidden]{display:none!important}.wrap{width:min(1152px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-6rem;left:1rem;z-index:4;background:var(--lime);color:var(--ink);padding:.5rem}.skip:focus{top:1rem}
-header{border-bottom:1px solid var(--line)}.nav{min-height:73px;display:flex;gap:12px 26px;align-items:center;justify-content:space-between}.wordmark{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none}.seal{display:grid;place-items:center;background:var(--lime);color:var(--ink);font:800 .82rem var(--mono);width:34px;height:34px;border-radius:2px}nav{display:flex;gap:clamp(12px,3vw,30px);flex-wrap:wrap}nav a,footer a{font-weight:650;text-decoration:none}nav a:hover,footer a:hover{color:var(--lime)}
-.hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center;padding-block:clamp(46px,7vw,94px)}.kicker,.label,.number,.caption,.tag{font:700 .75rem/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase}.kicker,.number{color:var(--lime)}h1,h2,h3{font-weight:900;line-height:.98;letter-spacing:-.056em}h1{font-size:clamp(3.4rem,8.2vw,7.1rem);margin-block:18px 23px;text-transform:uppercase}h1 span{display:block;color:var(--lime)}.lead{color:var(--muted);max-width:39ch;font-size:clamp(1rem,1.6vw,1.18rem)}.lead strong{color:var(--white)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}.button{min-height:46px;display:inline-flex;gap:14px;align-items:center;justify-content:center;padding:.63rem 1rem;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--white);font-weight:800;text-decoration:none;cursor:pointer}.primary{background:var(--lime);border-color:var(--lime);color:var(--ink)}.button:hover{border-color:var(--lime)}.primary:hover{background:#edffa8}.icon{font:800 .95rem var(--mono)}
-.cover{position:relative;border:1px solid #9b8ab5;padding:6px;background:#181521;box-shadow:8px 8px 0 #302541;transform:rotate(-1.2deg)}.cover svg,.art svg{display:block;width:100%;height:auto}.caption{display:flex;justify-content:space-between;gap:10px;padding:9px 6px 3px;color:var(--muted);font-size:.67rem}.chapter{border-top:1px solid var(--line);padding-block:clamp(40px,6vw,70px)}.chapter-head{display:flex;align-items:end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:24px}.chapter-head h2,.contact h2{font-size:clamp(2.45rem,5.3vw,4.7rem);margin-top:8px}.chapter-head p:last-child{color:var(--muted);max-width:33ch}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.card{background:var(--panel);border:1px solid var(--line);border-radius:5px;overflow:hidden}.art{position:relative}.art-label{position:absolute;left:12px;bottom:10px;background:#12121a;color:#f6f2ee;padding:3px 7px;font:700 .63rem/1.5 var(--mono);letter-spacing:.08em}.body{padding:clamp(19px,3.3vw,32px)}.card h3{font-size:clamp(1.75rem,3.4vw,2.65rem);margin:12px 0}.card p:not(.label),.card li{color:var(--muted)}.label{color:var(--lav)}.aurora .label{color:var(--lime)}.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:18px 0}.tags li{border:1px solid var(--line);padding:3px 7px}.card details{border-top:1px solid var(--line);padding-top:7px}.card summary{cursor:pointer;min-height:36px;padding-block:7px;color:var(--white);font-weight:780;list-style:none;display:flex;justify-content:space-between;gap:12px}.card summary::-webkit-details-marker{display:none}.card summary::after{content:'+';color:var(--lime);font:800 1.2rem var(--mono)}.card details[open] summary::after{content:'−'}.card details ul{padding-left:20px;margin:.6rem 0 0}.card details p{margin-top:.5rem}
-.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}.services div{border:1px solid var(--line);background:#191822;padding:17px}.services dt{font-weight:820;color:var(--white);margin-bottom:5px}.services dd{margin:0;color:var(--muted);font-size:.94rem}.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr);align-items:center;gap:24px;background:#242035;border:1px solid #75658f;padding:clamp(20px,5vw,55px);margin-bottom:55px;position:relative}.contact p:not(.number){color:var(--muted);margin-top:12px}.handle{border-left:2px solid var(--lime);padding-left:16px}.handle code{display:block;color:var(--lime);font-size:1.14rem;overflow-wrap:anywhere;margin:4px 0 12px}.handle #status{min-height:1.65em;font-size:.83rem;margin:5px 0 0}footer{border-top:1px solid var(--line)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-block:20px;color:var(--muted)}
-@media(max-width:790px){.hero{grid-template-columns:1fr}.cover{width:min(100%,540px);margin-inline:auto}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.wrap{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;gap:8px;padding-block:11px}.nav a{padding-block:4px}.hero{padding-top:36px}.cover{transform:none;box-shadow:4px 4px 0 #302541}.projects,.contact{grid-template-columns:1fr}.chapter-head{align-items:start}h1{font-size:clamp(3.05rem,13vw,4.3rem)}.services div{padding:12px}.contact{margin-bottom:35px}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.button{transition:background-color .18s,border-color .18s}}
-
-.stack-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 22px}.stack-nav a{display:block;text-decoration:none;border:1px solid var(--line);padding:12px;background:#1b1924;font-weight:790}.stack-nav a:hover{border-color:var(--lime);color:var(--lime)}.stack-nav small{display:block;color:var(--muted);font:500 .72rem/1.5 var(--mono);margin-top:3px}.projects+.projects{margin-top:20px}.card[id]{scroll-margin-top:16px}.category{font:800 1.05rem/1.3 system-ui;letter-spacing:0;margin-bottom:4px}.source{background:#14131d;border:1px solid #514960;border-radius:4px;margin-top:12px;padding:8px 12px}.source pre{max-width:100%;overflow:auto;padding:12px;background:#101019;color:#d7f398;margin:.7rem 0 .4rem;font: .8rem/1.65 var(--mono);tab-size:4}.source summary{font-size:.91rem}.source small,.fine{color:var(--muted);font-size:.85rem}.source ::selection{background:#b9acfc;color:#191222}.card .source{border-top:1px solid #514960}.viewer{background:#161923;position:relative;padding:0;aspect-ratio:1.84;overflow:hidden;border-bottom:1px solid var(--line)}.viewer canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}.viewer canvas:active{cursor:grabbing}.viewer canvas:focus-visible{outline:2px solid var(--lime);outline-offset:-4px}.model-cap{position:absolute;top:12px;left:14px;color:#e3d7f3;pointer-events:none}.model-tools,.demo-tools{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin:.8rem 0}.model-tools button,.demo-tools button{min-height:38px;padding:5px 9px;font-size:.84rem}.model-tools label{display:flex;align-items:center;gap:7px;font-size:.85rem}.model-tools input{width:85px;accent-color:var(--lime)}.model-tools button[aria-pressed=true]{color:var(--lime);border-color:var(--lime)}.demo{border-top:1px solid var(--line);padding-top:.75rem;margin-top:1rem}.demo progress{width:100%;height:9px;accent-color:var(--lime);display:block;margin:.55rem 0}.demo output{display:block;color:var(--lime);font:700 .82rem/1.5 var(--mono)}.lang-list{list-style:none;padding:0;margin:1rem 0}.lang-list li{border-top:1px solid var(--line);padding:.6rem 0}.lang-list strong{color:var(--white)}
-@media(max-width:560px){.stack-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.stack-nav a{min-width:0}.viewer{aspect-ratio:1.45}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Pedro Lucas, desenvolvedor com foco em Python e Lua/Luau. Projetos para Discord e Roblox, sites e modelagem no Blender.">
+  <title>Pedro Lucas | Desenvolvedor</title>
+  <style>
+    :root{color-scheme:light;--bg:#f7f8f6;--paper:#fff;--ink:#172421;--muted:#4c5b56;--line:#d9e1dc;--accent:#176047;--tint:#e9f2ed;--dark:#14382d}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}h1,h2,h3,p,dl,dd{margin:0}a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible,summary:focus-visible,pre:focus-visible{outline:2px solid var(--accent);outline-offset:4px}button{font:inherit;cursor:pointer}[hidden]{display:none!important}.shell{width:min(1040px,calc(100% - 56px));margin-inline:auto}.skip{position:absolute;left:16px;top:-4rem;z-index:2;background:var(--paper);padding:8px 12px}.skip:focus{top:12px}
+    header{border-bottom:1px solid var(--line)}.topbar{min-height:67px;display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}.name{font-weight:760;text-decoration:none;letter-spacing:-.02em}nav{display:flex;align-items:center;flex-wrap:wrap;gap:6px clamp(14px,3vw,28px)}nav a{font-size:.9rem;font-weight:650;color:var(--muted);text-decoration:none;padding:8px 0}nav a:hover,.plain:hover{color:var(--accent);text-decoration:underline}
+    .hero{padding-block:clamp(58px,8vw,104px)}.eyebrow{font-size:.77rem;font-weight:760;color:var(--accent);letter-spacing:.11em;text-transform:uppercase}h1,h2,h3{line-height:1.13;letter-spacing:-.04em}h1{font-size:clamp(3.25rem,8vw,6.1rem);font-weight:750;margin:10px 0 14px}.lead{color:var(--muted);font-size:clamp(1.035rem,2vw,1.25rem);max-width:55ch;line-height:1.6}.lead strong{color:var(--ink);font-weight:700}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:24px}.button{display:inline-flex;min-height:44px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--ink);padding:8px 15px;text-decoration:none;font-size:.93rem;font-weight:700;line-height:1.3}.button:hover{border-color:var(--accent)}.primary{background:var(--accent);color:#fff;border-color:var(--accent)}.primary:hover{background:#104b37;color:#fff}.plain{font-size:.92rem;font-weight:680;color:var(--muted)}
+    .section{border-top:1px solid var(--line);padding-block:clamp(34px,5vw,59px);scroll-margin-top:16px}h2{font-size:clamp(1.95rem,4vw,2.85rem);font-weight:730}.section-head{margin-bottom:20px}.section-head p{color:var(--muted);margin-top:7px}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project{min-width:0;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:clamp(18px,3vw,27px)}.project-meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.pill{background:var(--tint);border-radius:4px;padding:2px 8px;font-size:.76rem;font-weight:700;color:#205842}.pill.neutral{background:#f0f2f1;color:var(--muted)}h3{font-size:clamp(1.3rem,2.5vw,1.65rem);font-weight:730}.project h3{margin-bottom:8px}.project p,.project li{color:var(--muted)}.project .blurb{flex:1}.project details{border-top:1px solid var(--line);margin-top:16px}.project summary{min-height:42px;padding:11px 0 2px;cursor:pointer;list-style:none;display:flex;gap:8px;justify-content:space-between;color:var(--accent);font-size:.9rem;font-weight:700}.project summary::-webkit-details-marker{display:none}.project summary::after{content:'+';font-size:1.08rem;line-height:1}.project details[open]>summary::after{content:'−'}.project details>p{margin-top:7px}.project pre{background:#f1f4f2;border:1px solid var(--line);border-radius:6px;color:#1c4235;line-height:1.6;font-size:.79rem;padding:12px;max-width:100%;overflow:auto}.project .fine{font-size:.83rem}.demo{background:var(--bg);border-radius:6px;padding:10px;margin-top:12px}.demo .actions{margin:0 0 7px}.demo output{color:var(--accent);font-weight:660;font-size:.86rem}.demo progress{width:100%;height:8px;accent-color:var(--accent);display:block;margin:3px 0 6px}
+    .tech{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tech > div{min-width:0;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.tech dt{font-weight:750;letter-spacing:-.02em}.tech dd{color:var(--muted);margin-top:4px;font-size:.89rem}.contact{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;padding:clamp(20px,4vw,38px);border-radius:10px;background:var(--dark);color:#fff;margin-bottom:42px;scroll-margin-top:16px}.contact p{color:#e0eae3;margin-top:7px;max-width:50ch}.contact .actions{margin:0}.contact code{font-size:.92rem;color:#e0eae3}.contact .button:focus-visible{outline-color:#fff}.contact #copy-status{font-size:.82rem;min-height:1.3em;margin:5px 0 0}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}footer .shell{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;padding-block:18px}
+    @media(max-width:760px){.tech{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.shell{width:calc(100% - 36px)}.topbar{padding-block:8px;min-height:0}.projects{grid-template-columns:1fr}.hero{padding-block:45px 46px}.contact{margin-bottom:32px}.contact .actions{gap:10px}}
+  </style>
 </head>
-<body id="inicio">
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header><div class="wrap nav"><a class="wordmark" href="#inicio"><span class="seal" aria-hidden="true">PL</span>Pedro Lucas</a><nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav></div></header>
-<main id="conteudo">
-<section class="wrap hero" aria-labelledby="nome">
-<div><p class="kicker">Portfólio de desenvolvimento</p><h1 id="nome">Pedro <span>Lucas</span></h1><p class="lead">Crio bots para Discord, sites e mecânicas para Roblox. Trabalho principalmente com <strong>Python e Lua/Luau</strong> e também modelo em 3D no Blender.</p><div class="actions"><a class="button primary" href="#projetos">Explorar projetos <span class="icon" aria-hidden="true">↘</span></a><a class="button" href="#contato">Fale comigo</a></div></div>
-<figure class="cover" >
-<svg role="img" aria-label="Ilustração em estilo mangá: personagem de cabelo castanho, olho direito verde e esquerdo azul, diante de uma cidade noturna" viewBox="0 0 560 414" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="sky" x2=".15" y2="1"><stop stop-color="#2a2141"/><stop offset="1" stop-color="#b379a9"/></linearGradient><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#251e34" opacity=".5"/></pattern><clipPath id="panel"><rect width="560" height="414"/></clipPath></defs>
-<g clip-path="url(#panel)"><path fill="url(#sky)" d="M0 0h560v414H0z"/><circle fill="#e5fc95" cx="387" cy="140" r="118"/><path fill="#b7d777" opacity=".8" d="M278 175h214l-3 7H281zm10 20h194l-5 6H293zm13 18h165l-6 6H308zm16 19h134l-10 6H327z"/><path fill="url(#dots)" d="M0 0h560v414H0z"/>
-<g fill="none" stroke="#f3cbe3" opacity=".6"><path d="M0 22l171 101M0 42l101 57M0 79l124 52M0 104l78 30M560 20l-143 72m143-41-112 53m112 6-55 25M14 222l110-42m400 5 36-8"/><path stroke-width="2" d="m67 83 18 8m-48 61 47-17m430-52 25-14"/></g>
-<path fill="#44334d" d="M0 315l42-10v-19h16v-28h24v41h27v-32h14v-43h6v43h26v21h18v-43h28v51h16v-17h23v33h45v-12h23v17h34v-28h30v-23h12v-16h4v16h11v22h29v-45h19v-45h5v45h20v28h16v-17h31v40h24v-22h28v-23h9v-31h10v31h10v147H0Z"/>
-<path fill="#251f35" d="M0 347h33v-33h32v35h25v-17h29v42h37v-23h31v-26h20v54h48v-21h72v-29h24v-19h13v61h43v-32h15v-27h21v42h19v-23h35v-41h19v-59h6v59h19v54h27v70H0z"/>
-<g fill="#cc9ac4" opacity=".8"><path d="M43 324h6v4h-6zm0 12h6v4h-6zm77 21h6v4h-6zm78-20h6v4h-6zm146-6h6v5h-6zm82-7h6v5h-6zm83-23h6v5h-6zm13 12h6v5h-6zm-13 12h6v5h-6z"/></g>
-<g stroke="#1b1420" stroke-width="5" stroke-linejoin="round">
-<path fill="#322a44" d="M108 414q15-58 67-84l58-23h84l66 26q48 25 63 81z"/><path fill="#675a7f" d="m110 414 30-57 59-31 20 15-42 73zm337 0-32-57-62-32-17 14 41 75z"/><path fill="#b97972" d="m237 282-4 37 39 43 44-46-9-35z"/>
-<path fill="#d69986" d="M201 220q-23-10-19 15 4 23 25 23m139-39q24-11 19 16-5 22-23 23"/>
-<path fill="#efbca1" d="M198 193q3-73 75-74 76 0 79 75l-9 63-19 28-43 29-30-8-40-41z"/><path fill="#d59787" stroke="none" d="m285 154 57 18 6 31-7 53-19 27-43 28 22-39 2-23-11-30z"/>
-<path fill="#693d32" d="m196 237-16-37-25 7 19-40-15-8 43-31-19-12 55-17-8-18 39 9 50-23-8 25 54 11-23 15 37 30-18 5 18 33-23-6-10 54-15-29-15-34-8 27-20-30-10 29-9-39-26 27 4-33-35 57-8-15z"/>
-<path fill="#ad6c4e" stroke="none" d="m174 186 71-71-21 38 57-49-17 37 44-31-17 25 38-13-16 15 36 15-29-4 22 32-22-13 12 31-26-37-8 21-21-33-7 30-8-35-25 20 1-19-32 39 7-28z"/><path fill="none" stroke="#e29c6a" opacity=".7" stroke-width="2" d="m194 153 54-40m20 17 40-25m13 35 27 20"/>
-<path fill="#faf0e9" stroke-width="3" d="m212 230 10-5 33 10-10 8-19-2zm83 4 34-10 11 3-11 13-19 3z"/><ellipse fill="#569757" stroke="#243327" stroke-width="2" cx="235" cy="234" rx="7" ry="8"/><ellipse fill="#589bd3" stroke="#244058" stroke-width="2" cx="319" cy="233" rx="7" ry="8"/><path fill="#fff9ed" stroke="none" d="M231 229h4v4h-4zm84-1h4v4h-4z"/><path fill="none" stroke-width="3" d="m210 217 20-2 25 9m42 0 24-10 17 2m-65 25-5 18 9 3m-12 20 25-3"/>
-<path fill="#242137" d="m234 308 42 35 39-37 27 26-29 23-14 59h-42l-22-57-25-24z"/><path fill="none" stroke="#ddfd78" stroke-width="3" d="m226 334 23 21 16 52m65-73-24 23-15 51"/>
-</g><path fill="#ddfd78" d="m50 45 5 14 14 5-14 5-5 14-5-14-14-5 14-5zm456 186 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path fill="none" stroke="#f4e3ed" stroke-width="2" d="M17 57V17h40m486 40V17h-40M17 357v40h40m486-40v40h-40"/>
-</g></svg><figcaption class="caption"><span>Personagem do portfólio</span><a href="#blender">Girar em 3D ↘</a></figcaption></figure>
-</section>
-<section class="wrap chapter" id="projetos" aria-labelledby="titulo-projetos">
-<div class="chapter-head"><div><p class="number">Capítulo 01</p><h2 id="titulo-projetos">Projetos em destaque</h2></div><p>Explore os projetos por tecnologia.</p></div>
-<nav class="stack-nav" aria-label="Tecnologias do portfólio"><a href="#python">Python<small>01 / Discord</small></a><a href="#luau">Lua/Luau<small>02 / Roblox</small></a><a href="#blender">Blender<small>03 / Modelagem</small></a><a href="#outras">Outras linguagens<small>04 / Java, C++, JS</small></a></nav>
-<div class="projects">
-<article class="card" id="python"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="pontos-rpg" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#443260"/></pattern></defs><path fill="#bca7ed" d="M0 0h510v215H0z"/><path fill="url(#pontos-rpg)" d="M0 0h510v215H0z"/><path fill="#e4d6ff" d="m90 215 300-215h73L167 215zm83 0L464 0h17L190 215z"/><g fill="none" stroke="#674ca2" stroke-width="2"><circle cx="251" cy="107" r="86"/><circle cx="251" cy="107" r="96" stroke-dasharray="5 6"/></g><g stroke="#211936" stroke-width="4" stroke-linejoin="round"><path fill="#66518e" d="m253 41 71 37 9 72-76 44-77-43 2-72z"/><path fill="#efe2ff" d="m249 28 71 37 9 72-76 44-77-43 2-72z"/><path fill="#c7aefa" d="m249 28-29 89 100-52-67 116-33-64-44 21 2-72z"/><path fill="none" d="m220 117 109 20m-109-20-42-51"/></g><path fill="#35264f" d="m110 37 4 11 11 4-11 4-4 11-4-11-11-4 11-4zm300 111 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></svg><span class="art-label">Arte conceitual · 01</span></div><div class="body"><p class="label">Python // Discord</p><h3>Bot de RPG</h3><p>Protótipo de RPG para Discord. Os jogadores interagem por comandos de barra, treinam e evoluem sem sair do servidor.</p><ul class="tags" aria-label="Recursos"><li class="tag">Comandos de barra</li><li class="tag">Progressão</li></ul><details><summary>Ver detalhes do bot</summary><p><strong>O que eu desenvolvi:</strong> comandos para jogadores e a lógica de treino e evolução. O protótipo explora como organizar a progressão em interações curtas, dentro do próprio Discord.</p></details><div class="demo" id="treino" hidden><p class="label">Demo no navegador</p><div class="demo-tools"><button class="button primary" type="button" id="ganhar-xp">Treinar +25 XP</button><button class="button" type="button" id="reiniciar-xp">Zerar demo</button></div><progress id="xp" max="100" value="0" aria-label="Progresso de experiência"></progress><output id="nivel" aria-live="polite">Nível 1 · 0/100 XP</output></div>
-<details class="source"><summary>Ver exemplo de código Python</summary><small>Amostra didática da mecânica; não é o código-fonte do bot.</small><pre tabindex="0"><code>def treinar(nivel: int, xp: int) -&gt; tuple[int, int]:
-    niveis_ganhos, xp_restante = divmod(xp + 25, 100)
-    return nivel + niveis_ganhos, xp_restante</code></pre></details></div></article>
-<article class="card aurora" id="luau"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="grade-aurora" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="#6d874a" stroke-opacity=".56"/></pattern></defs><path fill="#c9e785" d="M0 0h510v215H0z"/><path fill="url(#grade-aurora)" d="M0 0h510v215H0z"/><path fill="#e3fbac" d="m0 157 409-157h45L0 176zm510 25-111 33h99l12-7z"/><path d="M47 159 144 106 217 154 316 99 401 125 464 68" fill="none" stroke="#31472b" stroke-width="3" stroke-dasharray="8 6"/><g fill="#eefbc3" stroke="#304124" stroke-width="3"><circle cx="47" cy="159" r="7"/><circle cx="144" cy="106" r="7"/><circle cx="401" cy="125" r="7"/><circle cx="464" cy="68" r="7"/></g><g stroke="#222d25" stroke-width="4" stroke-linejoin="round"><path fill="#6b8950" d="m202 142 49-23 57 24 1 29-55 28-53-24z"/><path fill="#344a35" d="m188 81 65-37 68 33-4 72-63 37-66-36z"/><path fill="#edf8c0" d="m188 81 65 31 68-35-68-33z"/><path fill="#91ac61" d="m188 81 65 31 1 74-66-36z"/><path fill="#dffe79" stroke="none" d="m201 110 15 8v13l-15-7zm26 12 16 8v14l-16-8z"/><path fill="none" stroke="#c1e785" stroke-width="2" d="m266 121 37-20m-37 29 37-20"/></g><path fill="none" stroke="#435d34" stroke-width="2" d="M20 55V20h35m435 35V20h-35"/></svg><span class="art-label">Arte conceitual · 02</span></div><div class="body"><p class="label">Lua/Luau // Roblox Studio</p><h3>Aurora Bots</h3><p>NPCs para Roblox com perfis de comportamento diferentes para evitar que todos se movam do mesmo jeito.</p><ul class="tags" aria-label="Recursos"><li class="tag">Navegação</li><li class="tag">Comportamento de NPCs</li></ul><details><summary>Ver detalhes dos NPCs</summary><p><strong>O que eu desenvolvi:</strong> lógica de navegação pelo mapa e perfis que variam o comportamento dos NPCs. O objetivo é reduzir padrões repetitivos durante a partida.</p></details><details class="source"><summary>Ver exemplo de código Luau</summary><small>Amostra de como sortear um perfil de NPC; não é o código-fonte do Aurora Bots.</small><pre tabindex="0"><code>local perfis = {"patrulha", "exploracao", "guarda"}
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="shell topbar">
+      <a class="name" href="#inicio">Pedro Lucas</a>
+      <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#tecnologias">Tecnologias</a><a href="#contato">Contato</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="nome">
+      <p class="eyebrow">Desenvolvedor freelance</p>
+      <h1 id="nome">Pedro Lucas</h1>
+      <p class="lead">Desenvolvo sites, bots para Discord e sistemas para jogos no Roblox. Minhas principais linguagens são <strong>Python e Lua/Luau</strong>.</p>
+      <div class="actions"><a class="button primary" href="#projetos">Ver projetos</a><a class="button" href="#contato">Fale comigo</a><a class="plain" href="https://github.com/pedrolucas4912">GitHub <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="section" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="section-head"><h2 id="titulo-projetos">Projetos</h2><p>Dois projetos pessoais em Python e Luau.</p></div>
+      <div class="projects">
+        <article class="project" id="python">
+          <div class="project-meta"><span class="pill">Python</span><span class="pill neutral">Discord</span></div>
+          <h3>Bot de RPG</h3><p class="blurb">Protótipo de RPG para Discord com comandos de barra, treinamento e progressão de personagens.</p>
+          <details><summary>Detalhes do bot</summary>
+            <p>Os jogadores treinam e progridem por comandos dentro do servidor, sem precisar instalar outro app.</p>
+            <div class="demo" id="demo" hidden><div class="actions"><button type="button" class="button" id="train">Treinar +25 XP</button><button type="button" class="button" id="reset">Reiniciar</button></div><progress id="xp" aria-label="Experiência" max="100" value="0"></progress><output id="level" aria-live="polite">Nível 1 · 0/100 XP</output></div>
+            <p class="fine">Exemplo da lógica de XP, não o código-fonte do bot.</p>
+            <pre tabindex="0"><code>def treinar(nivel: int, xp: int) -&gt; tuple[int, int]:
+    niveis, resto = divmod(xp + 25, 100)
+    return nivel + niveis, resto</code></pre>
+          </details>
+        </article>
+        <article class="project" id="luau">
+          <div class="project-meta"><span class="pill">Lua/Luau</span><span class="pill neutral">Roblox Studio</span></div>
+          <h3>Aurora Bots</h3><p class="blurb">Sistema de NPCs para Roblox que combina navegação pelo mapa e perfis de comportamento para reduzir movimentos repetitivos.</p>
+          <details><summary>Detalhes dos NPCs</summary>
+            <p>O projeto separa a navegação do comportamento de cada NPC, para que personagens no mesmo mapa não ajam todos da mesma forma.</p>
+            <p class="fine">Exemplo de seleção de perfil, não o código-fonte do projeto.</p>
+            <pre tabindex="0"><code>local perfis = {"patrulha", "exploracao", "guarda"}
 local sorteador = Random.new()
 
 local function escolherPerfil(): string
     return perfis[sorteador:NextInteger(1, #perfis)]
-end</code></pre></details></div></article>
-</div>
-<div class="projects">
-<article class="card" id="blender"><div class="viewer"><canvas id="mascote3d" tabindex="0" aria-label="Busto 3D do personagem: cabelo castanho, olho direito verde e esquerdo azul" aria-describedby="como-girar">Visualizador do busto, disponível em um navegador compatível com Canvas.</canvas><span class="model-cap label" aria-hidden="true">Estudo 3D / 01</span></div><div class="body"><p class="label">03 // Blender e modelagem 3D</p><h3>Personagem em 3D</h3><p>Uma versão low-poly do personagem da capa, feita para este site. Dá pra ver o volume do cabelo, o casaco e os dois olhos de perto.</p><p class="fine" id="como-girar">Arraste para girar. Também dá para usar as setas quando o visor estiver em foco.</p><div class="model-tools" id="controles-3d" hidden><button class="button" type="button" id="frente">Voltar à frente</button><button class="button" type="button" id="malha" aria-pressed="false">Mostrar malha</button><label>Zoom <input id="zoom" type="range" min="75" max="150" value="100"></label></div></div></article>
-<article class="card" id="outras"><div class="body"><p class="label">04 // Outras linguagens</p><h3>Java, C++ e JavaScript</h3><p>Python e Lua/Luau são minhas principais linguagens. Também trabalho com:</p><ul class="lang-list"><li><strong>Java</strong></li><li><strong>C++</strong></li><li><strong>JavaScript</strong> · interfaces e interações no navegador</li></ul><p class="fine">O código desta página, incluindo o visualizador 3D e a demo de XP, está aberto no GitHub.</p><div class="actions"><a class="button" href="https://github.com/pedrolucas4912/pedrolucas4912.github.io/blob/main/index.html">Ver código do portfólio ↗</a></div></div></article>
-</div>
-</section>
-<section class="wrap chapter" id="servicos" aria-labelledby="titulo-servicos"><div class="chapter-head"><div><p class="number">Capítulo 02</p><h2 id="titulo-servicos">Como posso ajudar</h2></div></div><dl class="services"><div><dt>Bots para Discord</dt><dd>Comandos, menus e automações em Python.</dd></div><div><dt>Roblox Studio</dt><dd>Mecânicas de jogo, NPCs e ajustes em scripts Luau.</dd></div><div><dt>Sites</dt><dd>Landing pages, portfólios e funcionalidades sob medida.</dd></div><div><dt>Blender</dt><dd>Modelagem de objetos e recursos 3D para jogos.</dd></div></dl></section>
-<section class="wrap contact" id="contato" aria-labelledby="titulo-contato"><div><p class="number">Capítulo 03</p><h2 id="titulo-contato">Vamos conversar?</h2><p>Me chama no Discord com a sua ideia, o que precisa ficar pronto e o prazo que você tem em mente.</p></div><div class="handle"><span class="label">Discord</span><code id="discord">munipluca2</code><button class="button primary" id="copiar" type="button" hidden>Copiar usuário do Discord</button><p id="status" role="status"></p></div></section>
-</main>
-<footer><div class="wrap"><span>Pedro Lucas · Portfólio</span><a href="https://github.com/pedrolucas4912">Perfil no GitHub <span aria-hidden="true">↗</span></a><a href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a></div></footer>
-<script>
-const button=document.querySelector('#copiar');
-const status=document.querySelector('#status');
-if(navigator.clipboard?.writeText){
-  button.hidden=false;
-  button.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText(document.querySelector('#discord').textContent.trim());status.textContent='Usuário copiado.';}
-    catch{status.textContent='Selecione e copie o usuário acima.';}
-  });
-}
-
-(() => {
-  const demo = document.querySelector('#treino');
-  const meter = document.querySelector('#xp');
-  const readout = document.querySelector('#nivel');
-  let level = 1, xp = 0;
-  const show = () => { meter.value = xp; readout.textContent = 'Nível ' + level + ' · ' + xp + '/100 XP'; };
-  document.querySelector('#ganhar-xp').addEventListener('click', () => { xp += 25; if (xp >= 100) { level++; xp -= 100; } show(); });
-  document.querySelector('#reiniciar-xp').addEventListener('click', () => { level = 1; xp = 0; show(); });
-  demo.hidden = false;
-})();
-(() => {
-  const canvas = document.querySelector('#mascote3d');
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return;
-  const TAU = Math.PI * 2;
-  const faces = [];
-  const face = (pts, color) => faces.push({pts, color});
-  const loft = (rings, colors, n = 12) => {
-    const vertices = rings.map(([y,rx,rz,cz]) => Array.from({length:n},(_,i)=>{
-      const a = i*TAU/n;
-      return [Math.sin(a)*rx,y,cz+Math.cos(a)*rz];
-    }));
-    for(let j=0;j+1<vertices.length;j++) for(let i=0;i<n;i++) {
-      const k=(i+1)%n, a=vertices[j], b=vertices[j+1];
-      const shade=(i+Math.floor(j/2))%colors.length;
-      face([a[i],b[i],b[k],a[k]],colors[shade]);
+end</code></pre>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="tecnologias" aria-labelledby="titulo-tecnologias">
+      <div class="section-head"><h2 id="titulo-tecnologias">Tecnologias</h2></div>
+      <dl class="tech">
+        <div><dt>Python</dt><dd>Bots para Discord e automações.</dd></div>
+        <div><dt>Lua/Luau</dt><dd>Mecânicas de jogo, scripts e NPCs no Roblox Studio.</dd></div>
+        <div><dt>Blender</dt><dd>Modelagem de objetos e recursos 3D para jogos.</dd></div>
+        <div><dt>Outras linguagens</dt><dd>Java, C++ e JavaScript.</dd></div>
+      </dl>
+    </section>
+    <section class="contact" id="contato" aria-labelledby="titulo-contato">
+      <div><h2 id="titulo-contato">Contato</h2><p>Quer tirar um projeto do papel? Me conta a ideia e o prazo pelo Discord.</p></div>
+      <div><div class="actions"><code>@<span id="discord">munipluca2</span></code><button type="button" class="button" id="copy" hidden>Copiar usuário</button></div><p id="copy-status" role="status"></p></div>
+    </section>
+  </main>
+  <footer><div class="shell"><span>Pedro Lucas</span><a href="https://github.com/pedrolucas4912/pedrolucas4912.github.io/blob/main/index.html">Código do portfólio no GitHub</a></div></footer>
+  <script>
+    const copy = document.querySelector('#copy');
+    const copyStatus = document.querySelector('#copy-status');
+    if (navigator.clipboard?.writeText) {
+      copy.hidden = false;
+      copy.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(document.querySelector('#discord').textContent);
+          copyStatus.textContent = 'Usuário copiado.';
+        } catch {
+          copyStatus.textContent = 'Selecione e copie o usuário acima.';
+        }
+      });
     }
-    face(vertices[0].slice().reverse(),colors[1]);
-    face(vertices[vertices.length-1],colors[0]);
-  };
-  const detail = (xy,z,c) => face(xy.map(([x,y])=>[x,y,z]),c);
-  loft([[.08,1.02,.68,0],[.26,1.12,.72,0],[.38,1.01,.66,0]],['#7770a1','#464361','#5b5279','#36334f']);
-  loft([[.38,.91,.53,0],[.75,.97,.48,.01],[1.02,.76,.38,0],[1.17,.39,.31,0]],['#373451','#494362','#29263e','#514664']);
-  loft([[1,.30,.24,0],[1.49,.29,.26,0]],['#c68774','#e0a68d','#ad6b66']);
-  loft([[1.35,.21,.24,.12],[1.49,.40,.42,.09],[1.70,.53,.48,.04],[2.08,.57,.50,0],[2.37,.53,.46,-.02],[2.58,.39,.33,-.02]],['#edbda1','#dfaa91','#db9c88','#d29888','#efc4a9','#efc0a6']);
-  loft([[2.16,.57,.54,-.025],[2.44,.60,.54,-.045],[2.65,.53,.44,-.065],[2.76,.35,.33,-.07],[2.82,.13,.15,-.06]],['#935538','#78412e','#824830','#64402e','#a96644']);
-  const tufts=[[-.48,2.48,-.19,-.71,2.63,-.18],[-.32,2.7,.05,-.51,2.97,.03],[-.05,2.74,.06,-.08,3.1,.02],[.16,2.71,-.02,.42,2.97,-.19],[.47,2.57,-.08,.73,2.66,-.13],[-.47,2.27,.23,-.48,1.98,.33],[.43,2.26,.24,.49,1.97,.30]];
-  tufts.forEach(([x,y,z,tx,ty,tz],i)=>{
-    const a=[x-.115,y,z],b=[x+.12,y,z],c=[x,y-.14,z+.20],d=[x,y-.10,z-.20],tip=[tx,ty,tz];
-    face([a,b,tip],'#875137');face([b,c,tip],i%2?'#a46240':'#71402d');face([c,a,tip],'#915434');face([d,b,tip],'#643d2e');face([a,d,tip],'#7a4832');
-  });
-  face([[-.46,2.45,.33],[-.04,2.67,.46],[-.18,2.35,.60],[-.37,2.13,.55]],'#9b5c3d');
-  face([[-.24,2.50,.45],[.18,2.64,.43],[.04,2.24,.58],[-.12,2.38,.58]],'#a96a47');
-  face([[.12,2.65,.41],[.48,2.44,.31],[.39,2.12,.50],[.27,2.34,.55]],'#79442f');
-  for(const sign of [-1,1]){
-    const shape = (points,z,c) => detail(points.map(([x,y])=>[x*sign,y]),z,c);
-    shape([[.07,2.015],[.23,2.07],[.45,2.075],[.37,1.955],[.19,1.94]],.529,'#32252d');
-    shape([[.10,2.003],[.24,2.045],[.415,2.057],[.348,1.969],[.194,1.958]],.533,'#fbefe2');
-    shape([[.195,2.028],[.286,2.042],[.314,2.006],[.291,1.967],[.208,1.970],[.185,1.997]],.539,sign<0?'#6ab779':'#66a8e9');
-    shape([[.23,2.021],[.265,2.027],[.278,2.001],[.259,1.975],[.23,1.983]],.543,'#293949');
-    shape([[.211,2.018],[.235,2.022],[.242,2.004],[.219,1.997]],.547,'#fff7ea');
-    shape([[.12,2.098],[.31,2.16],[.432,2.15],[.415,2.124],[.29,2.121]],.521,'#55312a');
-    face([[sign*.09,1.11,.419],[sign*.31,1.10,.38],[sign*.49,.96,.344],[sign*.18,.72,.51]],'#655478');
-    face([[sign*.16,.73,.516],[sign*.36,1.03,.428],[sign*.40,1.04,.426],[sign*.21,.71,.519]],'#c8e97d');
-  }
-  face([[0,2.02,.49],[-.075,1.83,.50],[.015,1.83,.60],[.079,1.83,.50]],'#cc8f7e');
-  detail([[-.11,1.69],[.095,1.705],[.11,1.681],[-.065,1.667]],.495,'#773e44');
-  let yaw=0.03,pitch=.045,wire=false,drag=null;
-  const zoom=document.querySelector('#zoom');
-  const reset=document.querySelector('#frente');
-  const mesh=document.querySelector('#malha');
-  const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
-  const paint=()=>{
-    const w=canvas.clientWidth,h=canvas.clientHeight;
-    if(!w||!h) return;
-    const dpr=Math.min(window.devicePixelRatio||1,2);
-    if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);}
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    ctx.clearRect(0,0,w,h);
-    const glow=ctx.createRadialGradient(w*.54,h*.43,8,w*.52,h*.53,Math.max(w,h)*.55);
-    glow.addColorStop(0,'#34344b');glow.addColorStop(1,'#161923');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
-    ctx.strokeStyle='#ffffff13';ctx.lineWidth=1;ctx.beginPath();
-    for(let x=12;x<w;x+=24){ctx.moveTo(x,0);ctx.lineTo(x,h);}
-    for(let y=12;y<h;y+=24){ctx.moveTo(0,y);ctx.lineTo(w,y);}
-    ctx.stroke();
-    ctx.fillStyle='#0d0f18a8';ctx.beginPath();ctx.ellipse(w*.50,h*.875,h*.31,h*.047,0,0,TAU);ctx.fill();
-    const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
-    const scale=Math.min(w/3.2,h/3.65)*Number(zoom.value)/100;
-    const project=([x,y,z])=>{
-      y-=1.54;
-      const X=cy*x+sy*z,Z=cy*z-sy*x,Y=cp*y-sp*Z,D=sp*y+cp*Z,P=8/(8-D);
-      return [w*.5+X*P*scale,h*.51-Y*P*scale,D];
-    };
-    const layers=faces.map(({pts,color})=>{const p=pts.map(project);return {p,color,d:p.reduce((a,q)=>a+q[2],0)/p.length};});
-    layers.sort((a,b)=>a.d-b.d);
-    for(const {p,color} of layers){
-      ctx.beginPath();ctx.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length;i++) ctx.lineTo(p[i][0],p[i][1]);ctx.closePath();
-      ctx.fillStyle=wire?'#242338':color;ctx.fill();ctx.lineWidth=wire ? .8 : .65;
-      ctx.strokeStyle=wire?'#c6e887a5':color;ctx.stroke();
+    let level = 1, xp = 0;
+    function renderDemo() {
+      document.querySelector('#xp').value = xp;
+      document.querySelector('#level').textContent = 'Nível ' + level + ' · ' + xp + '/100 XP';
     }
-  };
-  canvas.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0)return;drag=[e.pointerId,e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});
-  canvas.addEventListener('pointermove',e=>{if(!drag||drag[0]!==e.pointerId)return;yaw=(yaw+(e.clientX-drag[1])*.012)%TAU;pitch=clamp(pitch+(e.clientY-drag[2])*.007,-.66,.66);drag=[e.pointerId,e.clientX,e.clientY];paint();});
-  canvas.addEventListener('lostpointercapture',()=>{drag=null;});
-  canvas.addEventListener('pointercancel',()=>{drag=null;});
-  canvas.addEventListener('keydown',e=>{const delta={ArrowLeft:[-.17,0],ArrowRight:[.17,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(!delta)return;e.preventDefault();yaw=(yaw+delta[0])%TAU;pitch=clamp(pitch+delta[1],-.66,.66);paint();});
-  reset.addEventListener('click',()=>{yaw=0.03;pitch=.045;zoom.value=100;paint();});
-  mesh.addEventListener('click',()=>{wire=!wire;mesh.setAttribute('aria-pressed',wire);mesh.textContent=wire?'Mostrar cores':'Mostrar malha';paint();});
-  zoom.addEventListener('input',paint);
-  document.querySelector('#controles-3d').hidden=false;
-  if('ResizeObserver' in window) new ResizeObserver(paint).observe(canvas); else window.addEventListener('resize',paint);
-  paint();
-})();
-</script>
+    document.querySelector('#train').addEventListener('click', () => {
+      xp += 25;
+      if (xp >= 100) { xp -= 100; level++; }
+      renderDemo();
+    });
+    document.querySelector('#reset').addEventListener('click', () => { level = 1; xp = 0; renderDemo(); });
+    document.querySelector('#demo').hidden = false;
+  </script>
 </body>
 </html>
