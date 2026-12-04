@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Portfólio de Pedro Lucas. Projetos em Python e Luau para Discord e Roblox.">
+  <meta name="theme-color" content="#111419">
+  <title>Pedro Lucas | Portfólio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #111419;
+      --surface: #1a2027;
+      --line: #394550;
+      --text: #f3f6f3;
+      --muted: #b8c4c8;
+      --accent: #bdeea3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 5px;
+    }
+    .wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+    header .wrap, footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .75rem 1.5rem;
+      flex-wrap: wrap;
+      padding-block: 1.25rem;
+    }
+    header, footer { border-block-end: 1px solid var(--line); }
+    nav { display: flex; gap: .6rem 1rem; flex-wrap: wrap; }
+    nav a, .brand { color: var(--text); }
+    .brand { font-weight: 750; text-decoration: none; }
+    .hero {
+      padding-block: clamp(4rem, 12vw, 8rem);
+      border-block-end: 1px solid var(--line);
+      background: radial-gradient(ellipse at 100% 0%, #21392e 0%, transparent 60%);
+    }
+    h1, h2, h3, p { margin-block-start: 0; }
+    h1, h2 { line-height: 1.06; letter-spacing: -.045em; }
+    h1 { margin-block-end: 1.2rem; font-size: clamp(2.8rem, 8vw, 6.4rem); }
+    h2 { margin-block-end: 1.35rem; font-size: clamp(1.9rem, 4vw, 3rem); }
+    h3 { margin-block-end: .4rem; }
+    .stack { color: var(--accent); font-weight: 700; }
+    .intro { max-inline-size: 47ch; color: var(--muted); font-size: 1.16rem; }
+    .button {
+      display: inline-block;
+      padding: .6rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: .6rem;
+      background: var(--accent);
+      color: #102018;
+      font: inherit;
+      font-weight: 750;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .button[hidden] { display: none; }
+    .section { padding-block: clamp(2.7rem, 7vw, 4.5rem); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .project {
+      padding: clamp(1rem, 3vw, 1.7rem);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: var(--surface);
+    }
+    .project p, .services dd { color: var(--muted); }
+    .project .stack { color: var(--accent); margin-block-end: .5rem; }
+    details { border-block-start: 1px solid var(--line); padding-block-start: .65rem; }
+    summary { padding-block: .35rem; cursor: pointer; color: var(--accent); }
+    details p { margin: .65rem 0 0; }
+    .services { margin: 0; }
+    .services div {
+      padding: .8rem 0;
+      border-block-start: 1px solid var(--line);
+    }
+    dt { font-weight: 750; }
+    dd { margin: .15rem 0 0; }
+    .contact { border-block: 1px solid var(--line); background: var(--surface); }
+    .contact p { max-inline-size: 50ch; }
+    .contact code { color: var(--accent); font-size: 1em; }
+    #status { min-block-size: 1.6em; margin-block: .45rem 0; }
+    footer { border-block-end: 0; }
+    @media (max-width: 38rem) { .grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#inicio">Pedro Lucas</a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap">
+        <p class="stack">Python · Lua / Luau</p>
+        <h1 id="titulo">Oi, sou Pedro Lucas</h1>
+        <p class="intro">Desenvolvo bots para Discord, sites sob medida e mecânicas para Roblox. Também faço modelos 3D no Blender.</p>
+        <a class="button" href="#projetos">Ver projetos</a>
+      </div>
+    </section>
+    <section class="wrap section" id="projetos" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos pessoais</h2>
+      <div class="grid">
+        <article class="project">
+          <p class="stack">Python · Discord</p>
+          <h3>Bot de RPG para Discord</h3>
+          <p>Protótipo com comandos para jogadores e mecânicas de progressão.</p>
+          <details>
+            <summary>Ver detalhes do bot</summary>
+            <p>O projeto explora como treino e evolução podem funcionar por meio de comandos de barra no Discord.</p>
+          </details>
+        </article>
+        <article class="project">
+          <p class="stack">Luau · Roblox Studio</p>
+          <h3>Aurora Bots</h3>
+          <p>NPCs com comportamentos variados durante a partida.</p>
+          <details>
+            <summary>Ver detalhes dos NPCs</summary>
+            <p>O trabalho explora como combinar navegação pelo mapa e perfis de comportamento para reduzir movimentos repetitivos.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="servicos" aria-labelledby="titulo-servicos">
+      <h2 id="titulo-servicos">Como posso ajudar</h2>
+      <dl class="grid services">
+        <div><dt>Web</dt><dd>Sites sob medida e novas funcionalidades.</dd></div>
+        <div><dt>Discord</dt><dd>Bots em Python com comandos, menus e automações.</dd></div>
+        <div><dt>Roblox</dt><dd>Mecânicas, NPCs e ajustes em scripts Luau.</dd></div>
+        <div><dt>Blender</dt><dd>Modelagem de objetos e outros recursos 3D para jogos.</dd></div>
+      </dl>
+    </section>
+    <section class="contact section" id="contato" aria-labelledby="titulo-contato">
+      <div class="wrap">
+        <h2 id="titulo-contato">Vamos conversar?</h2>
+        <p>Me chama no Discord e conta o que você quer criar ou melhorar e o prazo que tem em mente.</p>
+        <p>Discord <code id="discord">munipluca2</code></p>
+        <button class="button" id="copiar" type="button" hidden>Copiar usuário do Discord</button>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Pedro Lucas</span>
+      <a href="https://github.com/pedrolucas4912">Perfil no GitHub</a>
+    </div>
+  </footer>
+  <script>
+    const copyButton = document.getElementById('copiar');
+    const statusMessage = document.getElementById('status');
+    if (navigator.clipboard?.writeText) {
+      copyButton.hidden = false;
+      copyButton.addEventListener('click', async () => {
+        const username = document.getElementById('discord').textContent.trim();
+        try {
+          await navigator.clipboard.writeText(username);
+          statusMessage.textContent = 'Usuário copiado.';
+        } catch {
+          statusMessage.textContent = 'Selecione e copie o usuário mostrado acima.';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
