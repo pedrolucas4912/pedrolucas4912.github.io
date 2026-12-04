@@ -14,6 +14,9 @@ header{border-bottom:1px solid var(--line)}.nav{min-height:73px;display:flex;gap
 .cover{position:relative;border:1px solid #9b8ab5;padding:6px;background:#181521;box-shadow:8px 8px 0 #302541;transform:rotate(-1.2deg)}.cover svg,.art svg{display:block;width:100%;height:auto}.caption{display:flex;justify-content:space-between;gap:10px;padding:9px 6px 3px;color:var(--muted);font-size:.67rem}.chapter{border-top:1px solid var(--line);padding-block:clamp(40px,6vw,70px)}.chapter-head{display:flex;align-items:end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:24px}.chapter-head h2,.contact h2{font-size:clamp(2.45rem,5.3vw,4.7rem);margin-top:8px}.chapter-head p:last-child{color:var(--muted);max-width:33ch}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.card{background:var(--panel);border:1px solid var(--line);border-radius:5px;overflow:hidden}.art{position:relative}.art-label{position:absolute;left:12px;bottom:10px;background:#12121a;color:#f6f2ee;padding:3px 7px;font:700 .63rem/1.5 var(--mono);letter-spacing:.08em}.body{padding:clamp(19px,3.3vw,32px)}.card h3{font-size:clamp(1.75rem,3.4vw,2.65rem);margin:12px 0}.card p:not(.label),.card li{color:var(--muted)}.label{color:var(--lav)}.aurora .label{color:var(--lime)}.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:18px 0}.tags li{border:1px solid var(--line);padding:3px 7px}.card details{border-top:1px solid var(--line);padding-top:7px}.card summary{cursor:pointer;min-height:36px;padding-block:7px;color:var(--white);font-weight:780;list-style:none;display:flex;justify-content:space-between;gap:12px}.card summary::-webkit-details-marker{display:none}.card summary::after{content:'+';color:var(--lime);font:800 1.2rem var(--mono)}.card details[open] summary::after{content:'−'}.card details ul{padding-left:20px;margin:.6rem 0 0}.card details p{margin-top:.5rem}
 .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}.services div{border:1px solid var(--line);background:#191822;padding:17px}.services dt{font-weight:820;color:var(--white);margin-bottom:5px}.services dd{margin:0;color:var(--muted);font-size:.94rem}.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr);align-items:center;gap:24px;background:#242035;border:1px solid #75658f;padding:clamp(20px,5vw,55px);margin-bottom:55px;position:relative}.contact p:not(.number){color:var(--muted);margin-top:12px}.handle{border-left:2px solid var(--lime);padding-left:16px}.handle code{display:block;color:var(--lime);font-size:1.14rem;overflow-wrap:anywhere;margin:4px 0 12px}.handle #status{min-height:1.65em;font-size:.83rem;margin:5px 0 0}footer{border-top:1px solid var(--line)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-block:20px;color:var(--muted)}
 @media(max-width:790px){.hero{grid-template-columns:1fr}.cover{width:min(100%,540px);margin-inline:auto}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.wrap{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;gap:8px;padding-block:11px}.nav a{padding-block:4px}.hero{padding-top:36px}.cover{transform:none;box-shadow:4px 4px 0 #302541}.projects,.contact{grid-template-columns:1fr}.chapter-head{align-items:start}h1{font-size:clamp(3.05rem,13vw,4.3rem)}.services div{padding:12px}.contact{margin-bottom:35px}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.button{transition:background-color .18s,border-color .18s}}
+
+.stack-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 22px}.stack-nav a{display:block;text-decoration:none;border:1px solid var(--line);padding:12px;background:#1b1924;font-weight:790}.stack-nav a:hover{border-color:var(--lime);color:var(--lime)}.stack-nav small{display:block;color:var(--muted);font:500 .72rem/1.5 var(--mono);margin-top:3px}.projects+.projects{margin-top:20px}.card[id]{scroll-margin-top:16px}.category{font:800 1.05rem/1.3 system-ui;letter-spacing:0;margin-bottom:4px}.source{background:#14131d;border:1px solid #514960;border-radius:4px;margin-top:12px;padding:8px 12px}.source pre{max-width:100%;overflow:auto;padding:12px;background:#101019;color:#d7f398;margin:.7rem 0 .4rem;font: .8rem/1.65 var(--mono);tab-size:4}.source summary{font-size:.91rem}.source small,.fine{color:var(--muted);font-size:.85rem}.source ::selection{background:#b9acfc;color:#191222}.card .source{border-top:1px solid #514960}.viewer{background:#161923;position:relative;padding:0;aspect-ratio:1.84;overflow:hidden;border-bottom:1px solid var(--line)}.viewer canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}.viewer canvas:active{cursor:grabbing}.viewer canvas:focus-visible{outline:2px solid var(--lime);outline-offset:-4px}.model-cap{position:absolute;top:12px;left:14px;color:#e3d7f3;pointer-events:none}.model-tools,.demo-tools{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin:.8rem 0}.model-tools button,.demo-tools button{min-height:38px;padding:5px 9px;font-size:.84rem}.model-tools label{display:flex;align-items:center;gap:7px;font-size:.85rem}.model-tools input{width:85px;accent-color:var(--lime)}.model-tools button[aria-pressed=true]{color:var(--lime);border-color:var(--lime)}.demo{border-top:1px solid var(--line);padding-top:.75rem;margin-top:1rem}.demo progress{width:100%;height:9px;accent-color:var(--lime);display:block;margin:.55rem 0}.demo output{display:block;color:var(--lime);font:700 .82rem/1.5 var(--mono)}.lang-list{list-style:none;padding:0;margin:1rem 0}.lang-list li{border-top:1px solid var(--line);padding:.6rem 0}.lang-list strong{color:var(--white)}
+@media(max-width:560px){.stack-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.stack-nav a{min-width:0}.viewer{aspect-ratio:1.45}}
 </style>
 </head>
 <body id="inicio">
@@ -22,33 +25,45 @@ header{border-bottom:1px solid var(--line)}.nav{min-height:73px;display:flex;gap
 <main id="conteudo">
 <section class="wrap hero" aria-labelledby="nome">
 <div><p class="kicker">Portfólio de desenvolvimento</p><h1 id="nome">Pedro <span>Lucas</span></h1><p class="lead">Crio bots para Discord, sites e mecânicas para Roblox. Trabalho principalmente com <strong>Python e Lua/Luau</strong> e também modelo em 3D no Blender.</p><div class="actions"><a class="button primary" href="#projetos">Explorar projetos <span class="icon" aria-hidden="true">↘</span></a><a class="button" href="#contato">Fale comigo</a></div></div>
-<figure class="cover" aria-hidden="true">
-<svg viewBox="0 0 560 414" xmlns="http://www.w3.org/2000/svg">
+<figure class="cover" >
+<svg role="img" aria-label="Ilustração em estilo mangá: personagem de cabelo castanho, olho direito verde e esquerdo azul, diante de uma cidade noturna" viewBox="0 0 560 414" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="sky" x2=".15" y2="1"><stop stop-color="#2a2141"/><stop offset="1" stop-color="#b379a9"/></linearGradient><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#251e34" opacity=".5"/></pattern><clipPath id="panel"><rect width="560" height="414"/></clipPath></defs>
 <g clip-path="url(#panel)"><path fill="url(#sky)" d="M0 0h560v414H0z"/><circle fill="#e5fc95" cx="387" cy="140" r="118"/><path fill="#b7d777" opacity=".8" d="M278 175h214l-3 7H281zm10 20h194l-5 6H293zm13 18h165l-6 6H308zm16 19h134l-10 6H327z"/><path fill="url(#dots)" d="M0 0h560v414H0z"/>
 <g fill="none" stroke="#f3cbe3" opacity=".6"><path d="M0 22l171 101M0 42l101 57M0 79l124 52M0 104l78 30M560 20l-143 72m143-41-112 53m112 6-55 25M14 222l110-42m400 5 36-8"/><path stroke-width="2" d="m67 83 18 8m-48 61 47-17m430-52 25-14"/></g>
 <path fill="#44334d" d="M0 315l42-10v-19h16v-28h24v41h27v-32h14v-43h6v43h26v21h18v-43h28v51h16v-17h23v33h45v-12h23v17h34v-28h30v-23h12v-16h4v16h11v22h29v-45h19v-45h5v45h20v28h16v-17h31v40h24v-22h28v-23h9v-31h10v31h10v147H0Z"/>
 <path fill="#251f35" d="M0 347h33v-33h32v35h25v-17h29v42h37v-23h31v-26h20v54h48v-21h72v-29h24v-19h13v61h43v-32h15v-27h21v42h19v-23h35v-41h19v-59h6v59h19v54h27v70H0z"/>
 <g fill="#cc9ac4" opacity=".8"><path d="M43 324h6v4h-6zm0 12h6v4h-6zm77 21h6v4h-6zm78-20h6v4h-6zm146-6h6v5h-6zm82-7h6v5h-6zm83-23h6v5h-6zm13 12h6v5h-6zm-13 12h6v5h-6z"/></g>
-<g stroke="#171424" stroke-width="5" stroke-linejoin="round">
-<path fill="#29253b" d="M113 423q8-62 60-95l61-29 70-5q41 16 64 55l27 74z"/>
-<path fill="#655879" d="M113 423q11-62 62-94l59-28 21 15-44 33-30 74zm186-119 33 9 43 60 16 50h-24l-38-74z"/>
-<path fill="#a57893" d="m226 275 8 49 31 32 39-42-16-53z"/>
-<path fill="#e7b8b3" d="M200 172q28-46 86-28 34 15 45 56l-4 39 11 25-16 7-12 26-23 17-23-6-31-27-21-27-22-44z"/>
-<path fill="#c18ba2" stroke="none" d="m192 193 31-21 48 16 18 39 36-17-18 44 12 13-12 28-20 15-20-6 15-21-15-31-19-21-9 41-20-35z"/>
-<path fill="#e5d9ed" d="m183 250-5-43-23 9 17-47-21-4 54-43-14-20 56 9 55-28-7 30 41 5-13 15 39 28-24 3 15 39-23-14-18 30-8-26-28 37 2-36-29 34-15-32-9 46-16-15-8 37z"/>
-<path fill="#9d8aaf" stroke="none" d="m181 209 31-53-12 49 34-43-8 43 36-34-15 51-13-26-9 46-16-15-7 20-16 1zm54-81 54-24-17 25 43-11-8 17 31 19-29-1 23 26-28-13-18 48-6-27 14-35-32 10 10-21-31 14z"/>
-<path fill="#ece5f4" stroke-width="3" d="m281 241 34-14-8 12-17 7z"/><path stroke="#526126" stroke-width="5" d="m300 235-1 6"/><path fill="none" stroke-width="3" d="m290 284 15-3m-83-34q-22-7-11 12l10 6"/>
-<path fill="#232033" d="m233 303 32 34 39-35 23 29-31 23-8 47-24 21-43-65-23-20z"/>
-</g><path fill="none" stroke="#ddfd78" stroke-width="3" d="m211 337 29 25 26 56m63-78-37 34-3 19"/><path fill="#ddfd78" d="m50 45 5 14 14 5-14 5-5 14-5-14-14-5 14-5zm456 186 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path fill="none" stroke="#f4e3ed" stroke-width="2" d="M17 57V17h40m486 40V17h-40M17 357v40h40m486-40v40h-40"/>
-</g></svg><figcaption class="caption"><span>Prólogo // Portfólio</span><span lang="ja">開幕</span></figcaption></figure>
+<g stroke="#1b1420" stroke-width="5" stroke-linejoin="round">
+<path fill="#322a44" d="M108 414q15-58 67-84l58-23h84l66 26q48 25 63 81z"/><path fill="#675a7f" d="m110 414 30-57 59-31 20 15-42 73zm337 0-32-57-62-32-17 14 41 75z"/><path fill="#b97972" d="m237 282-4 37 39 43 44-46-9-35z"/>
+<path fill="#d69986" d="M201 220q-23-10-19 15 4 23 25 23m139-39q24-11 19 16-5 22-23 23"/>
+<path fill="#efbca1" d="M198 193q3-73 75-74 76 0 79 75l-9 63-19 28-43 29-30-8-40-41z"/><path fill="#d59787" stroke="none" d="m285 154 57 18 6 31-7 53-19 27-43 28 22-39 2-23-11-30z"/>
+<path fill="#693d32" d="m196 237-16-37-25 7 19-40-15-8 43-31-19-12 55-17-8-18 39 9 50-23-8 25 54 11-23 15 37 30-18 5 18 33-23-6-10 54-15-29-15-34-8 27-20-30-10 29-9-39-26 27 4-33-35 57-8-15z"/>
+<path fill="#ad6c4e" stroke="none" d="m174 186 71-71-21 38 57-49-17 37 44-31-17 25 38-13-16 15 36 15-29-4 22 32-22-13 12 31-26-37-8 21-21-33-7 30-8-35-25 20 1-19-32 39 7-28z"/><path fill="none" stroke="#e29c6a" opacity=".7" stroke-width="2" d="m194 153 54-40m20 17 40-25m13 35 27 20"/>
+<path fill="#faf0e9" stroke-width="3" d="m212 230 10-5 33 10-10 8-19-2zm83 4 34-10 11 3-11 13-19 3z"/><ellipse fill="#569757" stroke="#243327" stroke-width="2" cx="235" cy="234" rx="7" ry="8"/><ellipse fill="#589bd3" stroke="#244058" stroke-width="2" cx="319" cy="233" rx="7" ry="8"/><path fill="#fff9ed" stroke="none" d="M231 229h4v4h-4zm84-1h4v4h-4z"/><path fill="none" stroke-width="3" d="m210 217 20-2 25 9m42 0 24-10 17 2m-65 25-5 18 9 3m-12 20 25-3"/>
+<path fill="#242137" d="m234 308 42 35 39-37 27 26-29 23-14 59h-42l-22-57-25-24z"/><path fill="none" stroke="#ddfd78" stroke-width="3" d="m226 334 23 21 16 52m65-73-24 23-15 51"/>
+</g><path fill="#ddfd78" d="m50 45 5 14 14 5-14 5-5 14-5-14-14-5 14-5zm456 186 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path fill="none" stroke="#f4e3ed" stroke-width="2" d="M17 57V17h40m486 40V17h-40M17 357v40h40m486-40v40h-40"/>
+</g></svg><figcaption class="caption"><span>Personagem do portfólio</span><a href="#blender">Girar em 3D ↘</a></figcaption></figure>
 </section>
 <section class="wrap chapter" id="projetos" aria-labelledby="titulo-projetos">
-<div class="chapter-head"><div><p class="number">Capítulo 01</p><h2 id="titulo-projetos">Projetos em destaque</h2></div><p>Dois projetos pessoais: progressão de RPG no Discord e comportamento de NPCs no Roblox.</p></div>
+<div class="chapter-head"><div><p class="number">Capítulo 01</p><h2 id="titulo-projetos">Projetos em destaque</h2></div><p>Explore os projetos por tecnologia.</p></div>
+<nav class="stack-nav" aria-label="Tecnologias do portfólio"><a href="#python">Python<small>01 / Discord</small></a><a href="#luau">Lua/Luau<small>02 / Roblox</small></a><a href="#blender">Blender<small>03 / Modelagem</small></a><a href="#outras">Outras linguagens<small>04 / Java, C++, JS</small></a></nav>
 <div class="projects">
-<article class="card"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="pontos-rpg" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#443260"/></pattern></defs><path fill="#bca7ed" d="M0 0h510v215H0z"/><path fill="url(#pontos-rpg)" d="M0 0h510v215H0z"/><path fill="#e4d6ff" d="m90 215 300-215h73L167 215zm83 0L464 0h17L190 215z"/><g fill="none" stroke="#674ca2" stroke-width="2"><circle cx="251" cy="107" r="86"/><circle cx="251" cy="107" r="96" stroke-dasharray="5 6"/></g><g stroke="#211936" stroke-width="4" stroke-linejoin="round"><path fill="#66518e" d="m253 41 71 37 9 72-76 44-77-43 2-72z"/><path fill="#efe2ff" d="m249 28 71 37 9 72-76 44-77-43 2-72z"/><path fill="#c7aefa" d="m249 28-29 89 100-52-67 116-33-64-44 21 2-72z"/><path fill="none" d="m220 117 109 20m-109-20-42-51"/></g><path fill="#35264f" d="m110 37 4 11 11 4-11 4-4 11-4-11-11-4 11-4zm300 111 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></svg><span class="art-label">Arte conceitual · 01</span></div><div class="body"><p class="label">Python // Discord</p><h3>Bot de RPG</h3><p>Protótipo de RPG para Discord. Os jogadores interagem por comandos de barra, treinam e evoluem sem sair do servidor.</p><ul class="tags" aria-label="Recursos"><li class="tag">Comandos de barra</li><li class="tag">Progressão</li></ul><details><summary>Ver detalhes do bot</summary><p><strong>O que eu desenvolvi:</strong> comandos para jogadores e a lógica de treino e evolução. O protótipo explora como organizar a progressão em interações curtas, dentro do próprio Discord.</p></details></div></article>
-<article class="card aurora"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="grade-aurora" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="#6d874a" stroke-opacity=".56"/></pattern></defs><path fill="#c9e785" d="M0 0h510v215H0z"/><path fill="url(#grade-aurora)" d="M0 0h510v215H0z"/><path fill="#e3fbac" d="m0 157 409-157h45L0 176zm510 25-111 33h99l12-7z"/><path d="M47 159 144 106 217 154 316 99 401 125 464 68" fill="none" stroke="#31472b" stroke-width="3" stroke-dasharray="8 6"/><g fill="#eefbc3" stroke="#304124" stroke-width="3"><circle cx="47" cy="159" r="7"/><circle cx="144" cy="106" r="7"/><circle cx="401" cy="125" r="7"/><circle cx="464" cy="68" r="7"/></g><g stroke="#222d25" stroke-width="4" stroke-linejoin="round"><path fill="#6b8950" d="m202 142 49-23 57 24 1 29-55 28-53-24z"/><path fill="#344a35" d="m188 81 65-37 68 33-4 72-63 37-66-36z"/><path fill="#edf8c0" d="m188 81 65 31 68-35-68-33z"/><path fill="#91ac61" d="m188 81 65 31 1 74-66-36z"/><path fill="#dffe79" stroke="none" d="m201 110 15 8v13l-15-7zm26 12 16 8v14l-16-8z"/><path fill="none" stroke="#c1e785" stroke-width="2" d="m266 121 37-20m-37 29 37-20"/></g><path fill="none" stroke="#435d34" stroke-width="2" d="M20 55V20h35m435 35V20h-35"/></svg><span class="art-label">Arte conceitual · 02</span></div><div class="body"><p class="label">Lua/Luau // Roblox Studio</p><h3>Aurora Bots</h3><p>NPCs para Roblox com perfis de comportamento diferentes para evitar que todos se movam do mesmo jeito.</p><ul class="tags" aria-label="Recursos"><li class="tag">Navegação</li><li class="tag">Comportamento de NPCs</li></ul><details><summary>Ver detalhes dos NPCs</summary><p><strong>O que eu desenvolvi:</strong> lógica de navegação pelo mapa e perfis que variam o comportamento dos NPCs. O objetivo é reduzir padrões repetitivos durante a partida.</p></details></div></article>
-</div></section>
+<article class="card" id="python"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="pontos-rpg" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#443260"/></pattern></defs><path fill="#bca7ed" d="M0 0h510v215H0z"/><path fill="url(#pontos-rpg)" d="M0 0h510v215H0z"/><path fill="#e4d6ff" d="m90 215 300-215h73L167 215zm83 0L464 0h17L190 215z"/><g fill="none" stroke="#674ca2" stroke-width="2"><circle cx="251" cy="107" r="86"/><circle cx="251" cy="107" r="96" stroke-dasharray="5 6"/></g><g stroke="#211936" stroke-width="4" stroke-linejoin="round"><path fill="#66518e" d="m253 41 71 37 9 72-76 44-77-43 2-72z"/><path fill="#efe2ff" d="m249 28 71 37 9 72-76 44-77-43 2-72z"/><path fill="#c7aefa" d="m249 28-29 89 100-52-67 116-33-64-44 21 2-72z"/><path fill="none" d="m220 117 109 20m-109-20-42-51"/></g><path fill="#35264f" d="m110 37 4 11 11 4-11 4-4 11-4-11-11-4 11-4zm300 111 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></svg><span class="art-label">Arte conceitual · 01</span></div><div class="body"><p class="label">Python // Discord</p><h3>Bot de RPG</h3><p>Protótipo de RPG para Discord. Os jogadores interagem por comandos de barra, treinam e evoluem sem sair do servidor.</p><ul class="tags" aria-label="Recursos"><li class="tag">Comandos de barra</li><li class="tag">Progressão</li></ul><details><summary>Ver detalhes do bot</summary><p><strong>O que eu desenvolvi:</strong> comandos para jogadores e a lógica de treino e evolução. O protótipo explora como organizar a progressão em interações curtas, dentro do próprio Discord.</p></details><div class="demo" id="treino" hidden><p class="label">Demo no navegador</p><div class="demo-tools"><button class="button primary" type="button" id="ganhar-xp">Treinar +25 XP</button><button class="button" type="button" id="reiniciar-xp">Zerar demo</button></div><progress id="xp" max="100" value="0" aria-label="Progresso de experiência"></progress><output id="nivel" aria-live="polite">Nível 1 · 0/100 XP</output></div>
+<details class="source"><summary>Ver exemplo de código Python</summary><small>Amostra didática da mecânica; não é o código-fonte do bot.</small><pre tabindex="0"><code>def treinar(nivel: int, xp: int) -&gt; tuple[int, int]:
+    niveis_ganhos, xp_restante = divmod(xp + 25, 100)
+    return nivel + niveis_ganhos, xp_restante</code></pre></details></div></article>
+<article class="card aurora" id="luau"><div class="art" aria-hidden="true"><svg viewBox="0 0 510 215"><defs><pattern id="grade-aurora" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="#6d874a" stroke-opacity=".56"/></pattern></defs><path fill="#c9e785" d="M0 0h510v215H0z"/><path fill="url(#grade-aurora)" d="M0 0h510v215H0z"/><path fill="#e3fbac" d="m0 157 409-157h45L0 176zm510 25-111 33h99l12-7z"/><path d="M47 159 144 106 217 154 316 99 401 125 464 68" fill="none" stroke="#31472b" stroke-width="3" stroke-dasharray="8 6"/><g fill="#eefbc3" stroke="#304124" stroke-width="3"><circle cx="47" cy="159" r="7"/><circle cx="144" cy="106" r="7"/><circle cx="401" cy="125" r="7"/><circle cx="464" cy="68" r="7"/></g><g stroke="#222d25" stroke-width="4" stroke-linejoin="round"><path fill="#6b8950" d="m202 142 49-23 57 24 1 29-55 28-53-24z"/><path fill="#344a35" d="m188 81 65-37 68 33-4 72-63 37-66-36z"/><path fill="#edf8c0" d="m188 81 65 31 68-35-68-33z"/><path fill="#91ac61" d="m188 81 65 31 1 74-66-36z"/><path fill="#dffe79" stroke="none" d="m201 110 15 8v13l-15-7zm26 12 16 8v14l-16-8z"/><path fill="none" stroke="#c1e785" stroke-width="2" d="m266 121 37-20m-37 29 37-20"/></g><path fill="none" stroke="#435d34" stroke-width="2" d="M20 55V20h35m435 35V20h-35"/></svg><span class="art-label">Arte conceitual · 02</span></div><div class="body"><p class="label">Lua/Luau // Roblox Studio</p><h3>Aurora Bots</h3><p>NPCs para Roblox com perfis de comportamento diferentes para evitar que todos se movam do mesmo jeito.</p><ul class="tags" aria-label="Recursos"><li class="tag">Navegação</li><li class="tag">Comportamento de NPCs</li></ul><details><summary>Ver detalhes dos NPCs</summary><p><strong>O que eu desenvolvi:</strong> lógica de navegação pelo mapa e perfis que variam o comportamento dos NPCs. O objetivo é reduzir padrões repetitivos durante a partida.</p></details><details class="source"><summary>Ver exemplo de código Luau</summary><small>Amostra de como sortear um perfil de NPC; não é o código-fonte do Aurora Bots.</small><pre tabindex="0"><code>local perfis = {"patrulha", "exploracao", "guarda"}
+local sorteador = Random.new()
+
+local function escolherPerfil(): string
+    return perfis[sorteador:NextInteger(1, #perfis)]
+end</code></pre></details></div></article>
+</div>
+<div class="projects">
+<article class="card" id="blender"><div class="viewer"><canvas id="mascote3d" tabindex="0" aria-label="Busto 3D do personagem: cabelo castanho, olho direito verde e esquerdo azul" aria-describedby="como-girar">Visualizador do busto, disponível em um navegador compatível com Canvas.</canvas><span class="model-cap label" aria-hidden="true">Estudo 3D / 01</span></div><div class="body"><p class="label">03 // Blender e modelagem 3D</p><h3>Personagem em 3D</h3><p>Uma versão low-poly do personagem da capa, feita para este site. Dá pra ver o volume do cabelo, o casaco e os dois olhos de perto.</p><p class="fine" id="como-girar">Arraste para girar. Também dá para usar as setas quando o visor estiver em foco.</p><div class="model-tools" id="controles-3d" hidden><button class="button" type="button" id="frente">Voltar à frente</button><button class="button" type="button" id="malha" aria-pressed="false">Mostrar malha</button><label>Zoom <input id="zoom" type="range" min="75" max="150" value="100"></label></div></div></article>
+<article class="card" id="outras"><div class="body"><p class="label">04 // Outras linguagens</p><h3>Java, C++ e JavaScript</h3><p>Python e Lua/Luau são minhas principais linguagens. Também trabalho com:</p><ul class="lang-list"><li><strong>Java</strong></li><li><strong>C++</strong></li><li><strong>JavaScript</strong> · interfaces e interações no navegador</li></ul><p class="fine">O código desta página, incluindo o visualizador 3D e a demo de XP, está aberto no GitHub.</p><div class="actions"><a class="button" href="https://github.com/pedrolucas4912/pedrolucas4912.github.io/blob/main/index.html">Ver código do portfólio ↗</a></div></div></article>
+</div>
+</section>
 <section class="wrap chapter" id="servicos" aria-labelledby="titulo-servicos"><div class="chapter-head"><div><p class="number">Capítulo 02</p><h2 id="titulo-servicos">Como posso ajudar</h2></div></div><dl class="services"><div><dt>Bots para Discord</dt><dd>Comandos, menus e automações em Python.</dd></div><div><dt>Roblox Studio</dt><dd>Mecânicas de jogo, NPCs e ajustes em scripts Luau.</dd></div><div><dt>Sites</dt><dd>Landing pages, portfólios e funcionalidades sob medida.</dd></div><div><dt>Blender</dt><dd>Modelagem de objetos e recursos 3D para jogos.</dd></div></dl></section>
 <section class="wrap contact" id="contato" aria-labelledby="titulo-contato"><div><p class="number">Capítulo 03</p><h2 id="titulo-contato">Vamos conversar?</h2><p>Me chama no Discord com a sua ideia, o que precisa ficar pronto e o prazo que você tem em mente.</p></div><div class="handle"><span class="label">Discord</span><code id="discord">munipluca2</code><button class="button primary" id="copiar" type="button" hidden>Copiar usuário do Discord</button><p id="status" role="status"></p></div></section>
 </main>
@@ -63,6 +78,110 @@ if(navigator.clipboard?.writeText){
     catch{status.textContent='Selecione e copie o usuário acima.';}
   });
 }
+
+(() => {
+  const demo = document.querySelector('#treino');
+  const meter = document.querySelector('#xp');
+  const readout = document.querySelector('#nivel');
+  let level = 1, xp = 0;
+  const show = () => { meter.value = xp; readout.textContent = 'Nível ' + level + ' · ' + xp + '/100 XP'; };
+  document.querySelector('#ganhar-xp').addEventListener('click', () => { xp += 25; if (xp >= 100) { level++; xp -= 100; } show(); });
+  document.querySelector('#reiniciar-xp').addEventListener('click', () => { level = 1; xp = 0; show(); });
+  demo.hidden = false;
+})();
+(() => {
+  const canvas = document.querySelector('#mascote3d');
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  const TAU = Math.PI * 2;
+  const faces = [];
+  const face = (pts, color) => faces.push({pts, color});
+  const loft = (rings, colors, n = 12) => {
+    const vertices = rings.map(([y,rx,rz,cz]) => Array.from({length:n},(_,i)=>{
+      const a = i*TAU/n;
+      return [Math.sin(a)*rx,y,cz+Math.cos(a)*rz];
+    }));
+    for(let j=0;j+1<vertices.length;j++) for(let i=0;i<n;i++) {
+      const k=(i+1)%n, a=vertices[j], b=vertices[j+1];
+      const shade=(i+Math.floor(j/2))%colors.length;
+      face([a[i],b[i],b[k],a[k]],colors[shade]);
+    }
+    face(vertices[0].slice().reverse(),colors[1]);
+    face(vertices[vertices.length-1],colors[0]);
+  };
+  const detail = (xy,z,c) => face(xy.map(([x,y])=>[x,y,z]),c);
+  loft([[.08,1.02,.68,0],[.26,1.12,.72,0],[.38,1.01,.66,0]],['#7770a1','#464361','#5b5279','#36334f']);
+  loft([[.38,.91,.53,0],[.75,.97,.48,.01],[1.02,.76,.38,0],[1.17,.39,.31,0]],['#373451','#494362','#29263e','#514664']);
+  loft([[1,.30,.24,0],[1.49,.29,.26,0]],['#c68774','#e0a68d','#ad6b66']);
+  loft([[1.35,.21,.24,.12],[1.49,.40,.42,.09],[1.70,.53,.48,.04],[2.08,.57,.50,0],[2.37,.53,.46,-.02],[2.58,.39,.33,-.02]],['#edbda1','#dfaa91','#db9c88','#d29888','#efc4a9','#efc0a6']);
+  loft([[2.16,.57,.54,-.025],[2.44,.60,.54,-.045],[2.65,.53,.44,-.065],[2.76,.35,.33,-.07],[2.82,.13,.15,-.06]],['#935538','#78412e','#824830','#64402e','#a96644']);
+  const tufts=[[-.48,2.48,-.19,-.71,2.63,-.18],[-.32,2.7,.05,-.51,2.97,.03],[-.05,2.74,.06,-.08,3.1,.02],[.16,2.71,-.02,.42,2.97,-.19],[.47,2.57,-.08,.73,2.66,-.13],[-.47,2.27,.23,-.48,1.98,.33],[.43,2.26,.24,.49,1.97,.30]];
+  tufts.forEach(([x,y,z,tx,ty,tz],i)=>{
+    const a=[x-.115,y,z],b=[x+.12,y,z],c=[x,y-.14,z+.20],d=[x,y-.10,z-.20],tip=[tx,ty,tz];
+    face([a,b,tip],'#875137');face([b,c,tip],i%2?'#a46240':'#71402d');face([c,a,tip],'#915434');face([d,b,tip],'#643d2e');face([a,d,tip],'#7a4832');
+  });
+  face([[-.46,2.45,.33],[-.04,2.67,.46],[-.18,2.35,.60],[-.37,2.13,.55]],'#9b5c3d');
+  face([[-.24,2.50,.45],[.18,2.64,.43],[.04,2.24,.58],[-.12,2.38,.58]],'#a96a47');
+  face([[.12,2.65,.41],[.48,2.44,.31],[.39,2.12,.50],[.27,2.34,.55]],'#79442f');
+  for(const sign of [-1,1]){
+    const shape = (points,z,c) => detail(points.map(([x,y])=>[x*sign,y]),z,c);
+    shape([[.07,2.015],[.23,2.07],[.45,2.075],[.37,1.955],[.19,1.94]],.529,'#32252d');
+    shape([[.10,2.003],[.24,2.045],[.415,2.057],[.348,1.969],[.194,1.958]],.533,'#fbefe2');
+    shape([[.195,2.028],[.286,2.042],[.314,2.006],[.291,1.967],[.208,1.970],[.185,1.997]],.539,sign<0?'#6ab779':'#66a8e9');
+    shape([[.23,2.021],[.265,2.027],[.278,2.001],[.259,1.975],[.23,1.983]],.543,'#293949');
+    shape([[.211,2.018],[.235,2.022],[.242,2.004],[.219,1.997]],.547,'#fff7ea');
+    shape([[.12,2.098],[.31,2.16],[.432,2.15],[.415,2.124],[.29,2.121]],.521,'#55312a');
+    face([[sign*.09,1.11,.419],[sign*.31,1.10,.38],[sign*.49,.96,.344],[sign*.18,.72,.51]],'#655478');
+    face([[sign*.16,.73,.516],[sign*.36,1.03,.428],[sign*.40,1.04,.426],[sign*.21,.71,.519]],'#c8e97d');
+  }
+  face([[0,2.02,.49],[-.075,1.83,.50],[.015,1.83,.60],[.079,1.83,.50]],'#cc8f7e');
+  detail([[-.11,1.69],[.095,1.705],[.11,1.681],[-.065,1.667]],.495,'#773e44');
+  let yaw=0.03,pitch=.045,wire=false,drag=null;
+  const zoom=document.querySelector('#zoom');
+  const reset=document.querySelector('#frente');
+  const mesh=document.querySelector('#malha');
+  const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
+  const paint=()=>{
+    const w=canvas.clientWidth,h=canvas.clientHeight;
+    if(!w||!h) return;
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);}
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,w,h);
+    const glow=ctx.createRadialGradient(w*.54,h*.43,8,w*.52,h*.53,Math.max(w,h)*.55);
+    glow.addColorStop(0,'#34344b');glow.addColorStop(1,'#161923');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
+    ctx.strokeStyle='#ffffff13';ctx.lineWidth=1;ctx.beginPath();
+    for(let x=12;x<w;x+=24){ctx.moveTo(x,0);ctx.lineTo(x,h);}
+    for(let y=12;y<h;y+=24){ctx.moveTo(0,y);ctx.lineTo(w,y);}
+    ctx.stroke();
+    ctx.fillStyle='#0d0f18a8';ctx.beginPath();ctx.ellipse(w*.50,h*.875,h*.31,h*.047,0,0,TAU);ctx.fill();
+    const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+    const scale=Math.min(w/3.2,h/3.65)*Number(zoom.value)/100;
+    const project=([x,y,z])=>{
+      y-=1.54;
+      const X=cy*x+sy*z,Z=cy*z-sy*x,Y=cp*y-sp*Z,D=sp*y+cp*Z,P=8/(8-D);
+      return [w*.5+X*P*scale,h*.51-Y*P*scale,D];
+    };
+    const layers=faces.map(({pts,color})=>{const p=pts.map(project);return {p,color,d:p.reduce((a,q)=>a+q[2],0)/p.length};});
+    layers.sort((a,b)=>a.d-b.d);
+    for(const {p,color} of layers){
+      ctx.beginPath();ctx.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length;i++) ctx.lineTo(p[i][0],p[i][1]);ctx.closePath();
+      ctx.fillStyle=wire?'#242338':color;ctx.fill();ctx.lineWidth=wire ? .8 : .65;
+      ctx.strokeStyle=wire?'#c6e887a5':color;ctx.stroke();
+    }
+  };
+  canvas.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0)return;drag=[e.pointerId,e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});
+  canvas.addEventListener('pointermove',e=>{if(!drag||drag[0]!==e.pointerId)return;yaw=(yaw+(e.clientX-drag[1])*.012)%TAU;pitch=clamp(pitch+(e.clientY-drag[2])*.007,-.66,.66);drag=[e.pointerId,e.clientX,e.clientY];paint();});
+  canvas.addEventListener('lostpointercapture',()=>{drag=null;});
+  canvas.addEventListener('pointercancel',()=>{drag=null;});
+  canvas.addEventListener('keydown',e=>{const delta={ArrowLeft:[-.17,0],ArrowRight:[.17,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(!delta)return;e.preventDefault();yaw=(yaw+delta[0])%TAU;pitch=clamp(pitch+delta[1],-.66,.66);paint();});
+  reset.addEventListener('click',()=>{yaw=0.03;pitch=.045;zoom.value=100;paint();});
+  mesh.addEventListener('click',()=>{wire=!wire;mesh.setAttribute('aria-pressed',wire);mesh.textContent=wire?'Mostrar cores':'Mostrar malha';paint();});
+  zoom.addEventListener('input',paint);
+  document.querySelector('#controles-3d').hidden=false;
+  if('ResizeObserver' in window) new ResizeObserver(paint).observe(canvas); else window.addEventListener('resize',paint);
+  paint();
+})();
 </script>
 </body>
 </html>
